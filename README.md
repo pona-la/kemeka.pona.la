@@ -12,7 +12,9 @@ This is a collaborative project brought to you by the Toki Pona community.
   </a>
 </div>
 
-Your help is welcome! Feel free to submit pull requests if you find anything that needs improvement.
+Work on the dictionary is done in a Google Sheet. Talk to the maintainers to be given access. Make sure to read the [editing and lexicography guide](https://kemeka.pona.la/lexicography/) first. Data from the sheet is mirrored to Github daily; do not edit the data in this repository directly, as your changes would otherwise be overwritten.
+
+If you want to improve the code, feel free to submit pull requests.
 
 Want to help but you're [new to Github? We can help!](https://github.com/pona-la/.github/blob/main/help/README.md)
 
