@@ -1,234 +1,241 @@
 times asked,submitted,keyword,pos,enumeration,tok,eng,examples
-123,,a,art,,"∅, wan",one thing,"mi moku e pan. | I ate **a** cookie.
+123,,a,det,1,"∅, wan",one thing,"mi moku e pan. | I ate **a** cookie.
 mi moku e pan **wan** taso. | I only ate **a** cookie."
 0,ijo vivi,abandon,v,1,weka (tan),"leave (someone) behind, forsake",tenpo ala la mi **weka** tan olin mi. | I would never **abandon** my partner.
 0,ijo vivi,abandon,v,2,kama pali ala,stop working on,mi **kama pali ala** e ilo mi. wile pali mi li weka. | I **abandoned** my coding project because I lost motivation.
-0,pakala Mapuju,able,adj,,ken,"having the capability, skill, strength, or power to do something",mi wile **ken** toki Nijon. | I want to be **able** to speak Japanese.
-29,"ijo vivi, pakala Mapuju",about,prep,,"toki e, toki lon, lon",on the topic of,"lipu ni li **toki e** kala. | This is a book **about** fish.
+29,"ijo vivi, pakala Mapuju",about,prep,1,"toki e, toki lon, lon",on the topic of,"lipu ni li **toki e** kala. | This is a book **about** fish.
 mi **toki lon** kili **lon** nasin moku ona. | I'm presenting **about** fruits and vegetables and how they're eaten.
 mi pilin ike **tawa** kama ni. | I'm mad **about** what happened."
-29,kala Asi,about,adv,,"anu poka, sama (lili)","or so, nearly, approximately","mi kute e ona tan sike nanpa 2006 **anu poka**. | I've been listening to it since **about** 2006.
+29,kala Asi,about,adv,1,"anu poka, sama (lili)","or so, nearly, approximately","mi kute e ona tan sike nanpa 2006 **anu poka**. | I've been listening to it since **about** 2006.
 lete pi tenpo lon en lete pi tenpo sike pini li **sama** lili. | It’s **about** as cold as it was last winter."
-0,ijo vivi,about to,,,"∅; (tenpo) poka, kama; see also [gonna]",(expressing immediate future),"o sona: mi mute li weka tan tomo. sina awen ala awen. | Just so you know: We're **about to** leave. Are you staying?
+0,ijo vivi,about to,phr,1,"∅; (tenpo) poka, kama; see also [gonna]",(expressing immediate future),"o sona: mi mute li weka tan tomo. sina awen ala awen. | Just so you know: We're **about to** leave. Are you staying?
 o kute wawa a. jan li ken **kama** toki e sona len nasa. | Perk your ears, he might be **about to** reveal a secret.
 tawa li open **lon tenpo poka**! | The journey is **about to** commence!
 moli pi monsuta suli li **poka** a! o awen utala! | The big monster is **about to** die! Keep fighting!"
-0,mun Kekan San,above,prep,,"sewi, lon sewi",located overhead of something else,pan li lon supa **sewi** tawa supa namako. | The cereal is on the shelf **above** the spice shelf.
-0,mun Kekan San,above,prep,,∅,intently uninvolved in something due to social status or similar,mi ante tawa ona li pali sama ala. | We are not like them. We are **above** their behavior.
-0,ijo vivi,accent,n,,(toki la) nasin kalama,features of oral speech that indicate social status,**nasin kalama** ona la mi sona e ni: ona li awen lon ma Italija lon tenpo suli. | I could tell from his **accent** that he has lived in Italy for a while.
+0,mun Kekan San,above,prep,1,"sewi, lon sewi",located overhead of something else,pan li lon supa **sewi** tawa supa namako. | The cereal is on the shelf **above** the spice shelf.
+0,mun Kekan San,above,prep,2,∅,intently uninvolved in something due to social status or similar,mi ante tawa ona li pali sama ala. | We are not like them. We are **above** their behavior.
+0,ijo vivi,accent,n,1,(toki la) nasin kalama,features of oral speech that indicate social status,**nasin kalama** ona la mi sona e ni: ona li awen lon ma Italija lon tenpo suli. | I could tell from his **accent** that he has lived in Italy for a while.
 0,"ijo vivi, lipamanka",accept,v,1,ken (e),to [approve],"wawa, ona li **ken** e pana mi lon utala! | Wow, they **accepted** my submission for the contest!
 mi **ken** e sina lon kulupu mi. | We shall **accept** you into our group. "
 0,lipamanka,accept,v,2,kama jo,to [recieve] willingly and by choice ,"mi **kama jo** e pan sina, lon supa pan mi. | I will **accept** your cake onto my table of cakes. "
 0,ijo vivi,accept,v,3,"kute, sona, pona; ike ala, utala ala",to take something as true without rejecting it,"wile mi la ona li kama kin. taso ona li wile ala la mi **kute e wile** ona li tawa lon taso. | I wanted her to come with, but she didn't want to, so I **accepted** it and just went on my own.
 ona li awen ken ala **sona** e ni: mani ale ona li weka. | He still can't **accept** that he lost all of his money.
 pona la mi mije la ni li **ike ala** tawa mama mi. | Luckily, my grandparents **accept** me as a guy."
-0,jan Tekinowi,accidentally,adv,,"tan pakala, tan ala wile",by mistake,"**pakala la**, telo mi li kama lon len mi. | I **accidentally** spilled my milk."
-0,,according,,,,,
-0,,according to,,,(toki) {ijo} la,based on what is said by,"**toki** pi jan sona **la** mi ale li moli lon suno kama. | **According to** scientists, we'll all die tomorrow.
+0,jan Tekinowi,accidentally,adv,1,"tan pakala, tan ala wile",by mistake,"**pakala la**, telo mi li kama lon len mi. | I **accidentally** spilled my milk."
+0,,according to,prep,1,(toki) {ijo} la,based on what is said by,"**toki** pi jan sona **la** mi ale li moli lon suno kama. | **According to** scientists, we'll all die tomorrow.
 jan Sewa li **toki** e ni: ma ale li supa. | **According to** Sarah, the world is flat."
-0,ijo vivi,accuracy,,,mute pakala,frequency of mistakes,**tenpo** mute ala la ilo li pana e sona **pakala**. | The detector has a high **accuracy**.
-0,jan Niwe,ache,,,"(pilin) ike, (pilin) pakala",a feeling of [pain],**pilin ike** li lon lawa mi. | I have a head**ache**.
-0,ilo Tani,across,,,tawa poka ante,through to the other side of,"nasin telo ni li suli a la ni li wile e wawa mute: jan li **tawa poka ante** ona. | Because this river is so wide, it's very difficult for people to go **across**."
+0,ijo vivi,accuracy,n,1,mute pakala,frequency of mistakes,**tenpo** mute ala la ilo li pana e sona **pakala**. | The detector has a high **accuracy**.
+0,jan Niwe,ache,n,1,"(pilin) ike, (pilin) pakala",a feeling of [pain],**pilin ike** li lon lawa mi. | I have a head**ache**.
+0,,ache,v,1,,,
+0,ilo Tani,across,prep,1,tawa poka ante,through to the other side of,"nasin telo ni li suli a la ni li wile e wawa mute: jan li **tawa poka ante** ona. | Because this river is so wide, it's very difficult for people to go **across**."
 0,ijo vivi,act,n,1,∅,something done,mi awen sona e ni lon ale: mama mi li pana e olin tawa mi. | I will always remember the **acts** of love from my parents.
 0,ijo vivi,act,n,2,"jan, kulupu",a performer of music; a musician or band,**jan** mute li pana e kalama ona lon tenpo ni! | Many **acts** will perform at this event!
 0,ijo vivi,act,n,3,"tenpo; open, insa, pini, ...",[part] of a theatrical performance,ijo suli li kama lon **insa** pi tenpo musi. | There's a pivotal scene in the second **act**.
 0,ijo vivi,act,v,1,len e wile ...,"to [pretend], to conceal one's true intent","jan lawa li kama! sina ale o **len e wile** ike sina! | The police are coming! Everyone, **act** natural!"
 0,ijo vivi,act,v,2,∅,to behave a certain way,tenpo poka la ona li kama utala e jan ale. | They've been **acting** hostile toward everybody lately.
 0,ijo vivi,act,v,3,kama jan pi lon ala,to perform in a theater,"tenpo mute la mi nasin ni: musi la mi **kama jan pi lon ala**, li pana e nasin ona e pilin ona e ale ona tawa lukin. mi open ni lon tenpo weka. | I do the following fairly often: For fun, I **become a fictional person**, and I demonstrate their ways, their feelings, everything about them to onlookers. I've been doing it for a long time."
-0,ijo vivi,act out,,,lon e,to perform a plan,"mi wile tawa ma weka. wile mi ni li open lon tenpo weka a. tenpo poka la mi kama ken **lon** e ona. | I've wanted to go to a faraway place for so long. Recently, I finally got to **act** it **out**."
-0,mun Kekan San,action,,,pali; ijo,something done,sina o **pali**! | You must take **action**!
-0,jan Saki,action,,,∅,"being in a situation, especially military combat",mama mi li kama moli lon **utala**. | My grandpa died in **action**.
-1,ijo vivi,actually,,,lon (la),in reality,toki ona li sama ala pali ona **lon**. | What he said is different from what he **actually** did.
-1,ijo vivi,actually,,,"mute, a",(used for emphasis),moku ni li pona mute **a**! | This food is **actually** so good!
-0,jan Tene,add,v,,pana e,"to put a thing with another, increasing the amount, or improving the whole",o **pana e** telo mama tawa pan. | **Add** milk to the cereal.
-0,ijo vivi,add,v,,wan e,in arithmetic,"sina **wan e** nanpa luka tu tu e nanpa luka luka la seme li kama? | When you **add** 9 and 10, what do you get?"
-1,ijo vivi,advice,,,"toki, nasin, sona","instructions, recommendations","**toki** ona la mi o kute ala e jan ike. | Her **advice** was to ignore the haters.
+0,ijo vivi,act out,v,1,lon e,to perform a plan,"mi wile tawa ma weka. wile mi ni li open lon tenpo weka a. tenpo poka la mi kama ken **lon** e ona. | I've wanted to go to a faraway place for so long. Recently, I finally got to **act** it **out**."
+0,mun Kekan San,action,n,1,pali; ijo,something done,sina o **pali**! | You must take **action**!
+0,jan Saki,action,n,2,∅,"being in a situation, especially military combat",mama mi li kama moli lon **utala**. | My grandpa died in **action**.
+1,ijo vivi,actually,adv,1,lon (la),in reality,toki ona li sama ala pali ona **lon**. | What he said is different from what he **actually** did.
+1,ijo vivi,actually,adv,2,"mute, a",(used for emphasis),moku ni li pona mute **a**! | This food is **actually** so good!
+0,jan Tene,add,v,1,pana e,"to put a thing with another, increasing the amount, or improving the whole",o **pana e** telo mama tawa pan. | **Add** milk to the cereal.
+0,ijo vivi,add,v,2,wan e,in arithmetic,"sina **wan e** nanpa luka tu tu e nanpa luka luka la seme li kama? | When you **add** 9 and 10, what do you get?"
+1,ijo vivi,advice,n,1,"toki, nasin, sona","instructions, recommendations","**toki** ona la mi o kute ala e jan ike. | Her **advice** was to ignore the haters.
 mi alasa pali e lipu suwi li pakala e pali lon sike. o pana e **nasin** tawa mi. | I'm trying to make origami, but I keep failing. Could you give me **advice**?"
-0,jan Niwe,affect,v,,ante,to alter or make a difference to something,ni li **ante** e kulupu kala. | This will **affect** the trout population.
-0,jan Niwe,affect,v,,"ike e pilin, ante e pilin",to move someone emotionally,moli pi mama ona li **ike** suli **e pilin** pi jan Maki. | The death of his parents greatly **affected** Makil.
-3,jan Tene,afraid,adj,,(pilin) monsuta,fearing or worrying about something,jan lili mute li **pilin monsuta** tan pimeja. | A lot of kids are **afraid** of the dark.
-13,"lipamanka, pakala Mapuju",after,,,"ni li pini la, pini ni la",occurring at a point of time following a reference,"mi moku e kili. **ni li pini, la** sijelo li pilin pona. | I ate some fruit. **After,** I was full.
+0,jan Niwe,affect,v,1,ante,to alter or make a difference to something,ni li **ante** e kulupu kala. | This will **affect** the trout population.
+0,jan Niwe,affect,v,2,"ike e pilin, ante e pilin",to move someone emotionally,moli pi mama ona li **ike** suli **e pilin** pi jan Maki. | The death of his parents greatly **affected** Makil.
+3,jan Tene,afraid,adj,1,(pilin) monsuta,fearing or worrying about something,jan lili mute li **pilin monsuta** tan pimeja. | A lot of kids are **afraid** of the dark.
+13,"lipamanka, pakala Mapuju",after,prep,1,"ni li pini la, pini ni la",occurring at a point of time following a reference,"mi moku e kili. **ni li pini, la** sijelo li pilin pona. | I ate some fruit. **After,** I was full.
 mi tawa kulupu sona nanpa. **pini ni la** mi ken weka tan ma sona ni. | I'm going to math class. **After** that I'll be able to leave this school."
-13,,after,,,kama (la),coming next,
-0,jan Saki,after all,,,ale la,despite everything,"**ale la**, mi jan taso. | I'm only human **after all**."
-6,kala Asi,afternoon,,,(insa pi) tenpo suno,part of the day after morning but before evening,"mi la **insa pi tenpo suno** li pona tawa telo suwi. open suno en tenpo pi kama pimeja la, tenpo pi pona ala. | In my opinion, the **afternoon** is a good time to take sweet drinks. Mornings and evenings, not so much."
-19,kala Asi,again,,,sin,"anew, once more, back","mi weka lili li kama **sin**. | I went away for a little bit and came back **again**.
+13,,after,adv,1,kama (la),coming next,
+0,jan Saki,after all,phr,1,ale la,despite everything,"**ale la**, mi jan taso. | I'm only human **after all**."
+6,kala Asi,afternoon,n,1,(insa pi) tenpo suno,part of the day after morning but before evening,"mi la **insa pi tenpo suno** li pona tawa telo suwi. open suno en tenpo pi kama pimeja la, tenpo pi pona ala. | In my opinion, the **afternoon** is a good time to take sweet drinks. Mornings and evenings, not so much."
+19,kala Asi,again,adv,1,sin,"anew, once more, back","mi weka lili li kama **sin**. | I went away for a little bit and came back **again**.
 **sin** la mi wile toki e ni: mi utala ala. mi wile sona taso. | Once **again**, I'd like to make it clear I'm not picking a fight, I just want to understand."
-2,ijo vivi,against,,,utala e; wile ala,in opposition to,"ona li **utala** e nasin ni: jan li jo e jan ante li lawa ale e ona. | He fought **against** slavery.
+2,ijo vivi,against,prep,1,utala e; wile ala,in opposition to,"ona li **utala** e nasin ni: jan li jo e jan ante li lawa ale e ona. | He fought **against** slavery.
 kulupu lawa li weka e mani mi **lon ala wile** mi. | The government is taking my money **against** my will."
-3,ijo vivi,age,,,suli (tenpo); lili; see also [old],amount of time someone has been alive,"sina **suli tenpo** seme? | What's your **age**?
+3,ijo vivi,age,n,1,suli (tenpo); lili; see also [old],amount of time someone has been alive,"sina **suli tenpo** seme? | What's your **age**?
 jan li **lili** sama sina la ona o lon ala tomo ni a! | People your **age** shouldn't be in this building!"
-3,ijo vivi,age,,,majuna,"majority, oldness",toki kulupu la jan li kama **majuna** la ona li kama sona. | They say that wisdom comes with **age**.
-3,ijo vivi,age,,,tenpo,era,**tenpo** lon la jan ale li ken lukin e sona ale lon ilo. | We're in the Information **Age**.
-0,ijo vivi,ago,,,pini,previously (marking a point in the past),suno **pini** nanpa tu wan la mi tawa tenpo musi. | Three days **ago** I went to a concert.
-3,kala Asi,agree,,,pilin sama,share the same opinion,mi ale li **pilin sama**. pini li pini. | I think we **agree**: the past is over.
-0,kala Asi,air,,,kon,gas of the atmosphere,"tenpo mute la mi pilin ala e ni lon insa: **kon** en telo li jaki ala lon ma mi. | We often take for granted the clean **air** and water in our city.
+3,ijo vivi,age,n,2,majuna,"majority, oldness",toki kulupu la jan li kama **majuna** la ona li kama sona. | They say that wisdom comes with **age**.
+3,ijo vivi,age,n,3,tenpo,era,**tenpo** lon la jan ale li ken lukin e sona ale lon ilo. | We're in the Information **Age**.
+0,ijo vivi,ago,post,1,pini,previously (marking a point in the past),suno **pini** nanpa tu wan la mi tawa tenpo musi. | Three days **ago** I went to a concert.
+3,kala Asi,agree,v,1,pilin sama,share the same opinion,mi ale li **pilin sama**. pini li pini. | I think we **agree**: the past is over.
+0,kala Asi,air,n,1,kon,gas of the atmosphere,"tenpo mute la mi pilin ala e ni lon insa: **kon** en telo li jaki ala lon ma mi. | We often take for granted the clean **air** and water in our city.
 kulupu waso li open e tawa **kon** ona. | The flock of birds took to the **air**."
-0,kala Asi,air,,,pilin,"feeling, sense",**pilin** la ona li wawa tan sijelo suli ona. | His broad shoulders gave him an **air** of strength and reliability.
-2,ijo vivi,alien,,,"jan mun, jan nasa, jan pi mun ante","sapient creatures, usually human-like, from another planet",**jan nasa** li kama tan mun ante tawa mi ale la sina seme? | What would you do if **aliens** arrived on earth?
-3,ijo vivi,alive,,,"moli ala; pilin, tawa, unpa, etc.","not dead; having the ability to feel, move, reproduce, etc.","pilin mi li pona ala. taso mi awen **moli ala**. | I'm not okay, but I'm **alive**."
-3,ijo vivi,alive,,,"pona, wawa, musi","invigorated, high-spirited, brisk","mama mi li majuna. taso ona li awen **pilin pona**. | My grandparents are getting on in the years, but they remain **alive and well**.
+0,kala Asi,air,n,2,pilin,"feeling, sense",**pilin** la ona li wawa tan sijelo suli ona. | His broad shoulders gave him an **air** of strength and reliability.
+2,ijo vivi,alien,n,1,"jan mun, jan nasa, jan pi mun ante","sapient creatures, usually human-like, from another planet",**jan nasa** li kama tan mun ante tawa mi ale la sina seme? | What would you do if **aliens** arrived on earth?
+,,alien,adj,1,,,
+3,ijo vivi,alive,adj,1,"moli ala; pilin, tawa, unpa, etc.","not dead; having the ability to feel, move, reproduce, etc.","pilin mi li pona ala. taso mi awen **moli ala**. | I'm not okay, but I'm **alive**."
+3,ijo vivi,alive,adj,2,"pona, wawa, musi","invigorated, high-spirited, brisk","mama mi li majuna. taso ona li awen **pilin pona**. | My grandparents are getting on in the years, but they remain **alive and well**.
 **pilin wawa** li lon kulupu lon tenpo musi. | The gathering was full of joy and felt **alive**."
-13,mute ante,all,,,ale,all,"ilo **ale** li wile e wawa. | **All** implements require some kind of energy.
+13,mute ante,all,"det, pron",1,ale,all,"ilo **ale** li wile e wawa. | **All** implements require some kind of energy.
 mi **ale** li pilin pona tan sitelen musi. | We **all** enjoyed the movie."
-0,mun Kekan San,allergy,n,,∅,"immune sensitivity to a given stimulus, often foods or pollen, potentially dangerous","mi ken ala moku e kili kiwen. ona li pini e uta mi la mi ken ala esun e kon. | I have an **allergy** to peanuts. They close up my throat, so I wouldn't be able to breathe."
-3,jan Tene,allow,,,ken,to give permission or make possible,mama li **ken e** len noka pi jaki ala taso lon insa tomo. | The parents only **allow** clean shoes inside the house.
-7,"jan Suko, ijo vivi",almost,,,poka (tawa),"close to, but not quite","**tenpo poka kama la**, ona tu li awen olin lon sike tu wan. | They've been together for **almost** three years.
+0,mun Kekan San,allergy,n,1,∅,"immune sensitivity to a given stimulus, often foods or pollen, potentially dangerous","mi ken ala moku e kili kiwen. ona li pini e uta mi la mi ken ala esun e kon. | I have an **allergy** to peanuts. They close up my throat, so I wouldn't be able to breathe."
+3,jan Tene,allow,v,1,ken,to give permission or make possible,mama li **ken e** len noka pi jaki ala taso lon insa tomo. | The parents only **allow** clean shoes inside the house.
+7,"jan Suko, ijo vivi",almost,adv,1,poka (tawa),"close to, but not quite","**tenpo poka kama la**, ona tu li awen olin lon sike tu wan. | They've been together for **almost** three years.
 jan moli li pakala e mi la mi kama **poka tawa** moli! | When the zombie hurt me, I **almost** died!"
-6,"lipamanka, jan Lakuse",alone,,,(wan) taso,without others,"mi **taso** lon ma lete. | I'm **alone** in the cold.
+6,"lipamanka, jan Lakuse",alone,"adj, adv",1,(wan) taso,without others,"mi **taso** lon ma lete. | I'm **alone** in the cold.
 pini pi tenpo musi la jan Isote li pilin pi **wan taso.** | At the end of the party, Isolde felt all **alone.** "
-0,ijo vivi,along,,,lon (poka),"on the edge of, lengthwise next to",mi tawa **lon** ma jelo pi poka telo. | We're taking a walk **along** the beach.
-0,ijo vivi,along,,,kin,"[together] with, [also]","mi kute e kalama musi la mi kalama **kin** e toki. | When I'm listening to a fun song, I sing **along** to the lyrics."
-7,lipamanka,already,,1,lon tenpo pini,"having happened in the past, perhaps unexpectedly",nasa la mi pilin e ni: ni li kama **lon tenpo pini**. | It's strange but I feel like this has **already** happened.
-7,via kala Asi,already,,1a,a,emphasizing that something happened,"I **already** told you the way here! | mi toki **a** e nasin kama tawa sina!
+0,ijo vivi,along,prep,1,lon (poka),"on the edge of, lengthwise next to",mi tawa **lon** ma jelo pi poka telo. | We're taking a walk **along** the beach.
+0,ijo vivi,along,adv,1,kin,"[together] with, [also]","mi kute e kalama musi la mi kalama **kin** e toki. | When I'm listening to a fun song, I sing **along** to the lyrics."
+7,lipamanka,already,adv,1,lon tenpo pini,"having happened in the past, perhaps unexpectedly",nasa la mi pilin e ni: ni li kama **lon tenpo pini**. | It's strange but I feel like this has **already** happened.
+7,via kala Asi,already,adv,1a,a,emphasizing that something happened,"I **already** told you the way here! | mi toki **a** e nasin kama tawa sina!
 I went to her room to try and wake her up, but she was **already** awake when I entered. | mi tawa tomo ona li wile pini e lape ona, taso lape ona li pini **a** lon tenpo kama mi."
-7,kala Asi,already,,2,kama,having changed,"sina awen pali e tomo sina. lon la ona li **kama** pona a tawa lukin. | You're still renovating your house, but it's **already** looking great."
-12,kala Asi,also,adv,,kin,"as well, too",mi **kin** li tawa. | I'm **also** leaving.
-12,kala Asi,also,conj,,"kin la, namako la, sama la",and in addition,"ona li pona tawa lukin mi. **kin** la soweli ona li suwi. | I find him handsome, **and also** his cat is adorable."
-0,ijo vivi,although,,,taso,despite,"sewi li pimeja ike. **taso** mi awen musi. | **Although** the sky is a dismal gray, I'm still having fun."
-2,ijo vivi,always,,,(tenpo) ale,at all times or circumstances,**ale la** mi olin e sina. | I will **always** love you.
-0,mun Kekan San,amaze,,,pilin wawa (tan),"impress someone, generally by a difficult act","mi tawa sike e sijelo mi la jan lukin li **pilin wawa**! | When I do cartwheels, everyone is **amazed**!"
-0,ijo vivi,ambivalent,,,"pilin li tu, wile li tu",feeling two contradicting emotions simultaneously,sitelen pi selo mi la **wile** mi **li tu**. | I'm sort of **ambivalent** over getting a tattoo.
-0,"pakala Mapuju, ijo vivi",ambivalent,,,pilin suli ala,"indifferent, apathetic","kalama li seme tawa sina? — a, mi **pilin suli ala** tawa ona. | How'd you like the album? — Eh, I'm kinda **ambivalent** about it."
-2,ilo Tani,among,,,lon (kulupu),mingling with,sike li **lon** kulupu pi lipu kasi. | The ball was **among** the leaves.
-0,ilo Tani,amount,,,mute,a quantity,"mi sona ala e **mute** soweli. | I'm not sure about the **amount** of cows.
+7,kala Asi,already,adv,2,kama,having changed,"sina awen pali e tomo sina. lon la ona li **kama** pona a tawa lukin. | You're still renovating your house, but it's **already** looking great."
+12,kala Asi,also,adv,1,kin,"as well, too",mi **kin** li tawa. | I'm **also** leaving.
+12,kala Asi,also,conj,1,"kin la, namako la, sama la",and in addition,"ona li pona tawa lukin mi. **kin** la soweli ona li suwi. | I find him handsome, **and also** his cat is adorable."
+0,ijo vivi,although,conj,1,taso,despite,"sewi li pimeja ike. **taso** mi awen musi. | **Although** the sky is a dismal gray, I'm still having fun."
+2,ijo vivi,always,adv,1,(tenpo) ale,at all times or circumstances,**ale la** mi olin e sina. | I will **always** love you.
+0,mun Kekan San,amazed,adj,1,pilin wawa (tan),"impress someone, generally by a difficult act","mi tawa sike e sijelo mi la jan lukin li **pilin wawa**! | When I do cartwheels, everyone is **amazed**!"
+0,ijo vivi,ambivalent,adj,1,"{pilin, wile} tu",feeling two contradicting emotions simultaneously,sitelen pi selo mi la **wile** mi **li tu**. | I'm sort of **ambivalent** over getting a tattoo.
+0,"pakala Mapuju, ijo vivi",ambivalent,adj,2,pilin suli ala,"indifferent, apathetic","kalama li seme tawa sina? — a, mi **pilin suli ala** tawa ona. | How'd you like the album? — Eh, I'm kinda **ambivalent** about it."
+2,ilo Tani,among,prep,1,lon (kulupu),mingling with,sike li **lon** kulupu pi lipu kasi. | The ball was **among** the leaves.
+0,ilo Tani,amount,n,1,mute,a quantity,"mi sona ala e **mute** soweli. | I'm not sure about the **amount** of cows.
 telo walo pi **mute** lili li kama lon supa. | A small **amount** of milk was spilled on the counter."
-0,ilo Tani,amount,,,suli,a volume or size,**suli** pi jaki ma li pakala e sijelo jan. | The **amount** of pollution in the world threatens people's health.
-56,kala Asi,and,conj,,"en, ∅",particle; connecting two noun phrases,"mi **en** sina o weka tan ma ni. | You **and** I should run away.
+0,ilo Tani,amount,n,2,suli,a volume or size,**suli** pi jaki ma li pakala e sijelo jan. | The **amount** of pollution in the world threatens people's health.
+56,kala Asi,and,conj,1,"en, ∅",particle; connecting two noun phrases,"mi **en** sina o weka tan ma ni. | You **and** I should run away.
 telo suli la telo **li** kama **li** weka. | Ocean tides come **and** go.
 **o** pali e lipu sina **o** lape. | Do your homework **and** go to bed.
 mi wan **e** pan **e** ko **e** kasi. | I make a sandwich out of bread, cheese, **and** salad.
 len ni li pona **lon** seli **lon** lete kin. | This outfit is suitable both for hot **and** cold weather."
-56,kala Asi,and,conj,,∅,particle; connecting two sentences,"mi kama la mi wile moku e ko li wile anpa e sina ale. ko mi li pini. | I have come here to chew bubblegum and kick ass, **and** I'm all out of bubblegum."
-2,ijo vivi,angel,,,"sewi, jan (sewi)",divine figure sent by a deity,**jan** Kapike li toki e wile sewi tawa kulupu jan. | The **angel** Gabriel announces God's will to humanity.
-2,ijo vivi,angel,,,jan suwi,"someone who is cute, innocent or kind","lape mi li pini la sina pana e moku tawa mi la sina **suwi mute** a. | Thanks for making me breakfast in bed, you little **angel**."
-2,mun Kekan San,anger,,,"(pilin) utala, (wile) utala",to cause to be hostile,mi weka e moku soweli la ona li wile **utala** e mi... | I **angered** the dog by taking their food...
-7,poni Kita,angry,adj,,pilin utala,in a hostile mood,"poki telo olin pi jan poka mi li weka la ona li **pilin utala** lili. | My friend's favorite mug is gone, so they're a bit **angry**."
-2,jan Tene,animal,n,,soweli,"fuzzy, four-legged creature that runs","kijetesantakalu li **soweli**. | Raccoons are **animals**.
+56,kala Asi,and,conj,2,∅,particle; connecting two sentences,"mi kama la mi wile moku e ko li wile anpa e sina ale. ko mi li pini. | I have come here to chew bubblegum and kick ass, **and** I'm all out of bubblegum."
+2,ijo vivi,angel,n,1,"sewi, jan (sewi)",divine figure sent by a deity,**jan** Kapike li toki e wile sewi tawa kulupu jan. | The **angel** Gabriel announces God's will to humanity.
+2,ijo vivi,angel,n,2,jan suwi,"someone who is cute, innocent or kind","lape mi li pini la sina pana e moku tawa mi la sina **suwi mute** a. | Thanks for making me breakfast in bed, you little **angel**."
+2,mun Kekan San,anger,"v, n",1,"(pilin) utala, (wile) utala",to cause to be hostile,mi weka e moku soweli la ona li wile **utala** e mi... | I **angered** the dog by taking their food...
+7,poni Kita,angry,adj,1,pilin utala,in a hostile mood,"poki telo olin pi jan poka mi li weka la ona li **pilin utala** lili. | My friend's favorite mug is gone, so they're a bit **angry**."
+2,jan Tene,animal,n,1,soweli,"fuzzy, four-legged creature that runs","kijetesantakalu li **soweli**. | Raccoons are **animals**.
 a! **soweli** ni li musi wawa! ona la mi kama wile lukin ala e nasin tawa! | Dude, those **animals** are so funny! They make me wanna merge without looking!"
-2,ijo vivi,animal,n,,kala,aquatic animal,**kala** nasa mute li lon anpa pi telo suli. | There are many strange **animals** on the bottom of the sea.
-0,ijo vivi,announce,v,,toki (suli),to make widely known (especially a future event),"mi pana e pali mi li **toki suli** ala e ona la jan mute ala li sona e ona. | I published my work, but I didn't **announce** it, so not many people know about it.
+2,ijo vivi,animal,n,2,kala,aquatic animal,**kala** nasa mute li lon anpa pi telo suli. | There are many strange **animals** on the bottom of the sea.
+,,animal,n,3,,invertebrate animals,
+0,ijo vivi,announce,v,1,toki (suli),to make widely known (especially a future event),"mi pana e pali mi li **toki suli** ala e ona la jan mute ala li sona e ona. | I published my work, but I didn't **announce** it, so not many people know about it.
 sitelen li pana e ma mute pi musi ilo tawa lukin. pini ona la lipu li **toki** e ni: mama ona li pana e ona tawa jan ale lon tenpo nanpa seme. | The trailer showed off many of the game's areas. A screen at the end **announced** the release date."
-4,jan Tene,another,,,sin,a further or additional one,o pana e poki telo **sin** tawa mi. | Please grab me **another** cup of tea. 
-4,jan Tene,another,,,ante,different,musi ni li ike a. mi o lukin e **ante**. | This movie was very boring. We should've watched **another**.
+4,jan Tene,another,det,1,sin,a further or additional one,o pana e poki telo **sin** tawa mi. | Please grab me **another** cup of tea. 
+4,jan Tene,another,pron,1,ijo ante,different,musi ni li ike a. mi o lukin e **ijo ante**. | This movie was very boring. We should've watched **another**.
 3,ijo vivi,answer,n,1,"sona (kama), toki",information given upon a [question],mi wile e sona tan mama: jan sin li kama tan seme? **sona kama** ona li nasa tawa mi. | I asked my parents: Where to babies come from? Their **answer** surprised me.
 3,jan Tene,answer,v,1,toki (e sona),to give requested information,ona li **toki** e nanpa wawa tawa alasa sona mi. | He **answered** my question with amazing statistics.
 3,jan Tene,answer,v,2,"ken e toki, kute e wile toki",to accept an incoming telephone [call],ala li **ken e toki**. ken la ona li lape. | No one is **answering**. They might be asleep.
-14,lipamanka,any,,,ale,"of a set, all possibilities are acceptable","jan **ale** li ken ni. | **Any** person can do that.
+14,lipamanka,any,det,1,ale,"of a set, all possibilities are acceptable","jan **ale** li ken ni. | **Any** person can do that.
 nasin **ale** li ken. | **Any** approach will do."
-14,ijo vivi,any,,,∅,(determiner used in questions or negative statements),"sina wile ala wile e sona namako? | Do you have **any** further questions?
+14,ijo vivi,any,det,2,∅,(determiner used in questions or negative statements),"sina wile ala wile e sona namako? | Do you have **any** further questions?
 mi sona ala a e tan. | I don't have **any** clue why."
-0,ijo vivi,anymore,,,kama ... ala; ... li weka,no longer,"mi **kama** olin **ala** e sina. mi weka. | I don't love you **anymore**. Goodbye.
+0,ijo vivi,anymore,adv,1,kama ... ala; ... li weka,no longer,"mi **kama** olin **ala** e sina. mi weka. | I don't love you **anymore**. Goodbye.
 ijo li ante lon insa mi. pilin monsuta mi **li weka**. | Something must have changed in me. I don't fear it **anymore**."
-5,jan Tene,anyone,,,jan ale,"of a set of individuals, all possibilities are acceptable",jan **ale** li ken ni. | **Anyone** can do that. 
-23,lipamanka,anything,,,ijo ale,"of a set of objects, all possibilities are acceptable",**ijo ale** li moku pona tawa mi. | I'll eat **anything**.
-5,ijo vivi,anyway,,,"taso, awen (as preverb)","[despite] of another option, [still]","sina ken awen lon weka. **taso** sina kama a. | You didn't have to come, but you did **anyway**.
+5,jan Tene,anyone,pron,1,jan ale,"of a set of individuals, all possibilities are acceptable",jan **ale** li ken ni. | **Anyone** can do that. 
+23,lipamanka,anything,pron,1,ijo ale,"of a set of objects, all possibilities are acceptable",**ijo ale** li moku pona tawa mi. | I'll eat **anything**.
+,kala Asi,anything,adv,1,a,"intensifier, in any way",ni en musi ilo li sama ala **a**! | It wasn't **anything** like a computer game!
+5,ijo vivi,anyway,adv,1,"taso, awen (as preverb)","[despite] of another option, [still]","sina ken awen lon weka. **taso** sina kama a. | You didn't have to come, but you did **anyway**.
 jan mute la moku ni li ike. taso mi **awen** wile moku e ona. | I've heard this food tastes bad, but I want to try it **anyway**."
-5,ijo vivi,anyway,,,ante la,(discourse marker introducing a new conversation topic),"mi pali pona e moku. **ante la**, nasin sin sina kili li seme a. | I think our food turned out great. **Anyway**, what was that about your apple experiments?"
-0,ijo vivi,apart,,,"weka, poka ala",separated,"jan utala o lon **ala** supa **poka**. | **Set** the two squabblers **apart**.
+5,ijo vivi,anyway,adv,2,ante la,(discourse marker introducing a new conversation topic),"mi pali pona e moku. **ante la**, nasin sin sina kili li seme a. | I think our food turned out great. **Anyway**, what was that about your apple experiments?"
+0,ijo vivi,apart,adv,1,"weka, poka ala",separated,"jan utala o lon **ala** supa **poka**. | **Set** the two squabblers **apart**.
 mi en sina li **weka** mute. jan li ken ala sona e **weka** pi suli ni. taso a, mi pilin e ni: awen la mi ken kama pona. | We might be thousands, if not millions of miles **apart**. But, I think we're going to be okay."
-0,ijo vivi,apart,,,tu; open; pakala,"into [part]s; opened, destroyed","mi **open** e ilo li pona e insa li wan sin e ona. | We **took** the computer **apart**, fixed it, and put it back together.
+0,ijo vivi,apart,adv,2,tu; open; pakala,"into [part]s; opened, destroyed","mi **open** e ilo li pona e insa li wan sin e ona. | We **took** the computer **apart**, fixed it, and put it back together.
 len mi li kama lon palisa la ona li **tu pakala** e ona. | My shirt got caught on a pole, which **tore** it **apart**."
-0,ijo vivi,apart from,,,... ala la,"except for, besides","sitelen li toki ike **ala** e meli **la** ona li musi mute a. | **Apart from** the misogynistic jokes, the movie was pretty funny."
-0,ijo vivi,appear,,,kama (lon),"to show up, to become present or visible",ni la jan moli li **kama** a!! | And then a skeleton **appeared**!!
-0,ijo vivi,appear,,,tawa lukin,"to [seem], [look]",**lukin la** mi ken ala pini e musi ni. | This puzzle **appears** impossible.
-4,lipamanka,apple,,,kili,"a very sweet, crisp, and crunchy fruit with a berry-like aroma","jan Saja li jo e **kili** tu wan. jan Awan li jo e **kili** luka tu. ona li wan e **kili** ale, la **kili** pi mute seme li lon? | Sarai has three **apples.** Abram has seven **apples.** If they combine all their **apples, how many **apples** are there? "
-0,ijo vivi,appropriate,,,pona,"befitting, suited","nimi 'suwi' li toki **pona** e ona. | ""Kind-hearted"" is an **appropriate** description of him."
-0,,archipelago,,,"kulupu {ma, nena}",a chain of [islands],ma Awawi li **kulupu pi nena mute** li tan seli pi anpa ma. | Hawaii is an **archipelago** formed by volcanic activity.
-0,ijo vivi,are you kidding me,,,"ike a, seme a, pakala a",(expressing exasperation),**seme a**? kiwen lili li weka ike tawa insa pi ilo suli a! | **Are you kidding me**? Now I've dropped the screw into the machine!
-0,jan Saki,are you kidding me,,,"seme a, sina toki e seme",(expressing confusion for what was just said),**sina toki e seme?** suwi mi li ken ala ni. | **Are you kidding me?** My baby would never do that.
-0,ijo vivi,area,,,ma,place,mi kama lon **ma** pi kasi nasa mute. | We found ourselves in an **area** where strange vegetation was abound.
-0,ijo vivi,area,,,"poka, ∅",part of surface,sitelen li pimeja ike lon ni. | The picture is too dark in that **area**.
-0,ijo vivi,area,,,suli,"size, footprint of an object",supa lape sina li **suli** seme? o nanpa e ona. | Measure the **area** of your bed.
-0,ilo Tani,argue,,,utala (toki),to debate in disagreement,ike la mama mi li **toki utala** lon tenpo mute. | I hate how my parents are always **arguing**.
-2,lipamanka,arm,,,luka,an appendage attached to the shoulders,mi pana **luka** e telo tawa uta sina. | I shall pour water into your mouth by means of my **arms.**
-0,"ijo vivi, jan Tekinowi",aromantic,,,olin nasa,experiencing romantic attraction in a reduced or divergent way,nasin **olin** mi li **nasa**. | I'm **aromantic**.
+0,ijo vivi,apart from,prep,1,... ala la,"except for, besides","sitelen li toki ike **ala** e meli **la** ona li musi mute a. | **Apart from** the misogynistic jokes, the movie was pretty funny."
+0,ijo vivi,appear,v,1,kama (lon),"to show up, to become present or visible",ni la jan moli li **kama** a!! | And then a skeleton **appeared**!!
+0,ijo vivi,appear,v,2,tawa lukin,"to [seem], [look]",**lukin la** mi ken ala pini e musi ni. | This puzzle **appears** impossible.
+4,lipamanka,apple,n,1,kili,"a very sweet, crisp, and crunchy fruit with a berry-like aroma","jan Saja li jo e **kili** tu wan. jan Awan li jo e **kili** luka tu. ona li wan e **kili** ale, la **kili** pi mute seme li lon? | Sarai has three **apples.** Abram has seven **apples.** If they combine all their **apples, how many **apples** are there? "
+0,ijo vivi,appropriate,adj,1,pona,"befitting, suited","nimi 'suwi' li toki **pona** e ona. | ""Kind-hearted"" is an **appropriate** description of him."
+0,,archipelago,n,1,"kulupu {ma, nena}",a chain of [islands],ma Awawi li **kulupu pi nena mute** li tan seli pi anpa ma. | Hawaii is an **archipelago** formed by volcanic activity.
+0,ijo vivi,are you kidding me,phr,1,"ike a, seme a, pakala a",(expressing exasperation),**seme a**? kiwen lili li weka ike tawa insa pi ilo suli a! | **Are you kidding me**? Now I've dropped the screw into the machine!
+0,jan Saki,are you kidding me,phr,2,"seme a, sina toki e seme",(expressing confusion for what was just said),**sina toki e seme?** suwi mi li ken ala ni. | **Are you kidding me?** My baby would never do that.
+0,ijo vivi,area,n,1,ma,place,mi kama lon **ma** pi kasi nasa mute. | We found ourselves in an **area** where strange vegetation was abound.
+0,ijo vivi,area,n,2,"poka, ∅",part of surface,sitelen li pimeja ike lon ni. | The picture is too dark in that **area**.
+0,ijo vivi,area,n,3,suli,"size, footprint of an object",supa lape sina li **suli** seme? o nanpa e ona. | Measure the **area** of your bed.
+0,ilo Tani,argue,v,1,utala (toki),to debate in disagreement,ike la mama mi li **toki utala** lon tenpo mute. | I hate how my parents are always **arguing**.
+2,lipamanka,arm,n,1,luka,an appendage attached to the shoulders,mi pana **luka** e telo tawa uta sina. | I shall pour water into your mouth by means of my **arms.**
+0,"ijo vivi, jan Tekinowi",aromantic,adj,1,olin nasa,experiencing romantic attraction in a reduced or divergent way,nasin **olin** mi li **nasa**. | I'm **aromantic**.
 2,ijo vivi,around,prep,1,"lon, lon poka, lon selo","surrounding, enclosing",mi pana e kili suwi **lon** ale pi **selo** pan. | I placed cute strawberries all **around** the cake's perimeter.
 2,ijo vivi,around,prep,2,"lon selo, lon weka, lon ala",on the edge of or away from,"mi tawa **lon selo** pi supa awen. | We walked **around** the parking lot.
 nasin suli li pini la mi tawa **lon** ona **ala**. | The highway was closed, so I made sure to drive **around** it."
 2,ijo vivi,around,prep,3,lon ale,"throughout, all over","sona li **lon ale** pi tomo ni. sina wan e ona ale la sina ken weka. | There are clues scattered **around** the room. If you find them all, you'll be able to leave."
 2,ijo vivi,around,prep,4,lon,"at, near",sina **lon** ma ni lon tenpo mute anu seme? | Are you **around** this place often?
 2,ijo vivi,around,adj,1,lon,present,kulupu pona li **lon** la tenpo moku li kama pona. | Dinnertime is better when friends are **around**.
-0,ijo vivi,arrogant,,,wile toki suli e ...,"boastful, tending to self-praise",tenpo mute la mi toki ala e pali mi. kulupu o pilin ala e ni: **mi alasa toki suli e mi lon ale**. | I don't talk about my achievements much because I don't want to come off as **arrogant**.
-0,"jan Saki, ijo vivi",art,,,"(nasin, sona) sitelen","visual art; the practice of drawing, painting, sculpting, etc.",seme la ken mi pi pali **sitelen** li ken kama wawa? | How do I get better at (making) **art**?
-0,jan Saki,art,,,sitelen,"an instance of visual art; a drawing, painting, sculpture, etc.",mi pilin pona wawa tan **sitelen** sina! | I love your **art**!
-0,jan Saki,art,,,tan pilin,something subjective or inexact (as opposed to [science]),"mama mi la, nasin pi seli moku li **tan pilin**. | For my nonna, cooking is an **art**."
-2,pakala Mapuju,as,,1,la,in comparison to,tomo mi **la** ona li suli ala. | It's not **as** large **as** my house.
-2,pakala Mapuju,as,,2,∅,from the position of,"mi sona mama e toki Inli li pilin e ni: nasin toki ni li nasa. | **As** a native English speaker, I find that an odd way to say it."
-2,pakala Mapuju,as,,3,sama,"in the manner of, in the way of","mi ken e weka pi jan awen, **sama** wile sina. | I will release the prisoners, **as** you wish."
-0,ijo vivi,ash,,,ko (seli),"dust formed when something burns, often white or gray",seli li pini. **ko** taso li awen lon poki. | The fire burned out. Only **ash** remains in the brazier.
-12,kala Asi,ask,v,,wile (sona),"to request something, especially information","jan lawa li **wile sona** e ni: jan seme li pilin ike li pali ala? | The manager **asked** who was out sick.
+0,ijo vivi,arrogant,adj,1,wile toki suli e ...,"boastful, tending to self-praise",tenpo mute la mi toki ala e pali mi. kulupu o pilin ala e ni: **mi alasa toki suli e mi lon ale**. | I don't talk about my achievements much because I don't want to come off as **arrogant**.
+0,"jan Saki, ijo vivi",art,n,1,"(nasin, sona) sitelen","visual art; the practice of drawing, painting, sculpting, etc.",seme la ken mi pi pali **sitelen** li ken kama wawa? | How do I get better at (making) **art**?
+0,jan Saki,art,n,2,sitelen,"an instance of visual art; a drawing, painting, sculpture, etc.",mi pilin pona wawa tan **sitelen** sina! | I love your **art**!
+0,jan Saki,art,n,3,tan pilin,something subjective or inexact (as opposed to [science]),"mama mi la, nasin pi seli moku li **tan pilin**. | For my nonna, cooking is an **art**."
+2,pakala Mapuju,as,prep,1,la,in comparison to,tomo mi **la** ona li suli ala. | It's not **as** large **as** my house.
+2,pakala Mapuju,as,prep,2,∅,from the position of,"mi sona mama e toki Inli li pilin e ni: nasin toki ni li nasa. | **As** a native English speaker, I find that an odd way to say it."
+2,pakala Mapuju,as,conj,1,sama,"in the manner of, in the way of","mi ken e weka pi jan awen, **sama** wile sina. | I will release the prisoners, **as** you wish."
+0,ijo vivi,ash,n,1,ko (seli),"dust formed when something burns, often white or gray",seli li pini. **ko** taso li awen lon poki. | The fire burned out. Only **ash** remains in the brazier.
+12,kala Asi,ask,v,1,wile (sona),"to request something, especially information","jan lawa li **wile sona** e ni: jan seme li pilin ike li pali ala? | The manager **asked** who was out sick.
 jan pakala li **wile** e telo. | The injured person **asked** for a glass of water."
-12,kala Asi,ask,v,,toki e wile,to express a need,sina **toki e wile** la mi pana. | **Ask** and you shall receive.
-12,kala Asi,ask,v,,o,a polite command,**o** weka. | I kindly **ask** you to leave.
-0,mun Kekan San,ass,n,,monsi,butt,mi tawa anpa li pakala e **monsi** mi! | I fell down and hurt my **ass**!
-0,jan Niwe,ass,n,,soweli,donkey,mi tawa anpa tan **soweli** mi tawa ma! | I fell off my **ass** onto the floor!
-6,"lipamanka, pakala Mapuju",at,prep,,"lon, la",in or near a place or time,"mi **lon** tomo awen pi ilo tawa. | I'm **at** the bus stop.
+12,kala Asi,ask,v,2,toki e wile,to express a need,sina **toki e wile** la mi pana. | **Ask** and you shall receive.
+12,kala Asi,ask,v,3,o,a polite command,**o** weka. | I kindly **ask** you to leave.
+0,mun Kekan San,ass,n,1,monsi,butt,mi tawa anpa li pakala e **monsi** mi! | I fell down and hurt my **ass**!
+0,jan Niwe,ass,n,2,soweli,donkey,mi tawa anpa tan **soweli** mi tawa ma! | I fell off my **ass** onto the floor!
+6,"lipamanka, pakala Mapuju",at,prep,1,"lon, la",in or near a place or time,"mi **lon** tomo awen pi ilo tawa. | I'm **at** the bus stop.
 tomo mi **la** mi moku. | I'm eating **at** my house."
-6,kala Asi,at,prep,,tawa,in the direction of,o pana ala wawa e kiwen **tawa** jan. | Don't throw rocks **at** people.
-0,lipamanka,atmosphere,,,kon sewi,the gas above the ground surrounding a planet,**kon sewi** li sama len mute poka. | The **atmosphere** is like many layers of cloth. 
-0,ijo vivi,atmosphere,,,pilin,"mood, vibe, energy","mi kama lon kulupu musi, li **pilin** e nasa lon ona, li weka. | I felt a strange **atmosphere** when I arrived at the party, so I decided to skedaddle."
-0,pakala Mapuju,attack,,,(kama) utala,to take a violent or aggressive action against another being or entity,"suno ni la ma Juwese li **kama utala** e ma Kanata. | The United States **attacked** Canada today.
+6,kala Asi,at,prep,2,tawa,in the direction of,o pana ala wawa e kiwen **tawa** jan. | Don't throw rocks **at** people.
+0,lipamanka,atmosphere,n,1,kon sewi,the gas above the ground surrounding a planet,**kon sewi** li sama len mute poka. | The **atmosphere** is like many layers of cloth. 
+0,ijo vivi,atmosphere,n,2,pilin,"mood, vibe, energy","mi kama lon kulupu musi, li **pilin** e nasa lon ona, li weka. | I felt a strange **atmosphere** when I arrived at the party, so I decided to skedaddle."
+0,pakala Mapuju,attack,v,1,(kama) utala,to take a violent or aggressive action against another being or entity,"suno ni la ma Juwese li **kama utala** e ma Kanata. | The United States **attacked** Canada today.
 jan li toki ike e tonsi la mi **utala** e ona. | If someone says something transphobic, I'll **attack** them."
-0,ijo vivi,attention,n,,(ken) kute,mental focus,"mi **kute** ala e toki pi jan sona. | I wasn't **paying attention** to the lecturer.
+0,ijo vivi,attention,n,1,(ken) kute,mental focus,"mi **kute** ala e toki pi jan sona. | I wasn't **paying attention** to the lecturer.
 mi **ken** ala awen **kute** e ijo lon tenpo suli. | I have a short **attention** span."
-0,ijo vivi,attention,interj,,o kute,call for someone's attention,**o kute a**! sona ni li suli. | **Attention** please! This is really important.
-0,kala Asi,authority,,,"ken, lawa",ability or permission to be in command,"sitelen li suno la wawa li tawa lon insa sina. sina **ken**. | As the symbol glows, power courses through you. **Authority**.
+0,ijo vivi,attention,interj,1,o kute,call for someone's attention,**o kute a**! sona ni li suli. | **Attention** please! This is really important.
+0,kala Asi,authority,n,1,"ken, lawa",ability or permission to be in command,"sitelen li suno la wawa li tawa lon insa sina. sina **ken**. | As the symbol glows, power courses through you. **Authority**.
 open la ona li toki utala e ni: ona a li **lawa** e kulupu. | He asserted his **authority** over the team right from the start."
 6,"mute ante, ijo vivi",autism,n,1,"ante lawa, lawa (li) ante, nasa lawa, lawa (li) nasa; nasin lawa (ante) la ...","a type of neurodivergency characterized by divergence in social situations, among many other symptoms","**lawa** mi li **ante**. | I am **autistic**.
 **nasin lawa** mi la moku mute li pana e pilin jaki tawa uta mi. | I'm **autistic**, so many foods will have an unpleasant texture to me."
 4,jan Lisente,awake,adj,1,(li) lape ala,"not sleeping or in a coma, conscious","sewi li pimeja. taso ona **li lape ala**. | It is nighttime, but she is **awake**."
-0,kala Asi,away,,,(tawa) weka,to a remote destination,"o **weka**! weka ala la mi toki utala sin e sina. | Now go **away**, or I shall taunt you a second time."
-0,kala Asi,away,,,lon weka,at a remote location,"ilo tawa li wile e telo wawa la tomo telo li lon **weka** ike. | If we need to refuel, the nearest gas station is miles **away**."
-0,jan Lisente,baby,,,(jan) lili,"a very young animal, before being a child",**jan lili** li musi kepeken leko. | The **baby** is playing with blocks.
-3,pakala Mapuju,back,,1,monsi,the side opposite to the front,sitelen musi li lon **monsi** pi tomo ni. | There's a mural on the **back** of that building.
-3,pakala Mapuju,back,,1a,monsi (sijelo),the back part of the body,"a, **monsi** mi li pilin pakala. | Ugh, my **back** hurts."
-4,kala Asi,bad,,,ike,"not good, negative, evil, unpleasant",tenpo ale la jan **ike** li kama lawa e ma. | It is always **bad** people who get to rule.
-4,kala Asi,bad,,,jaki,"spoiled, rotten, foul",tenpo li weka la moku li kama **jaki**. | Given enough time food goes **bad**.
-4,ijo vivi,bad,,,ken ... ike; wawa ala,unskilled,"a, **ken** sina utala li **ike** suli a! | Wow, you're really **bad** at fighting!
+0,kala Asi,away,"adv, adj",1,(tawa) weka,to a remote destination,"o **weka**! weka ala la mi toki utala sin e sina. | Now go **away**, or I shall taunt you a second time."
+0,kala Asi,away,"adv, adj",2,lon weka,at a remote location,"ilo tawa li wile e telo wawa la tomo telo li lon **weka** ike. | If we need to refuel, the nearest gas station is miles **away**."
+0,jan Lisente,baby,n,1,(jan) lili,"a very young animal, before being a child",**jan lili** li musi kepeken leko. | The **baby** is playing with blocks.
+3,pakala Mapuju,back,n,1,monsi,the side opposite to the front,sitelen musi li lon **monsi** pi tomo ni. | There's a mural on the **back** of that building.
+3,pakala Mapuju,back,n,1a,monsi (sijelo),the back part of the body,"a, **monsi** mi li pilin pakala. | Ugh, my **back** hurts."
+3,kala Asi,back,adv,1,sin,"again, repeating a previous state",mi o kama **sin**. | I'll be **back**.
+3,kala Asi,back,adv,2,weka,"away, at a distance","seli pakala la, jan li lon **weka** la, ona li tawa pona li kama pakala ala. | Those furthest **back** had the easiest time escaping the fire."
+3,kala Asi,back,adv,3,"tenpo pini, tenpo weka",relating to the past,sitelen ni la mi kama pilin e **tenpo weka**. | This film takes me **back**.
+4,kala Asi,bad,adj,1,ike,"not good, negative, evil, unpleasant",tenpo ale la jan **ike** li kama lawa e ma. | It is always **bad** people who get to rule.
+4,kala Asi,bad,adj,2,jaki,"spoiled, rotten, foul",tenpo li weka la moku li kama **jaki**. | Given enough time food goes **bad**.
+4,ijo vivi,bad,adj,3,ken ... ike; wawa ala,unskilled,"a, **ken** sina utala li **ike** suli a! | Wow, you're really **bad** at fighting!
 mi **wawa ala** lon toki Kanse. | I'm pretty **bad** at French."
-4,kala Asi,bad,,,"wawa, a",as an intensifier,ona li wile **a** utala lon poka. | He **badly** wanted to join the fight.
-0,lipamanka,bagpipe,,,"selo palisa kon, ilo kalama kon, etc.",a large instrument composed of a skin that is filled with air and squeezed into usually four pipes: three drones and one chanter,"ona li sona e nasin pi **selo palisa kon** | They know how to play **the bagpipes**.
+,kala Asi,badly,adv,1,ike,in a bad manner,o pilin ala e ni: mi **ike**. | Don't think **badly** of me.
+0,kala Asi,badly,adv,2,"wawa, a",as an intensifier,ona li wile **a** utala lon poka. | He **badly** wanted to join the fight.
+0,lipamanka,bagpipe,n,1,"selo palisa kon, ilo kalama kon, etc.",a large instrument composed of a skin that is filled with air and squeezed into usually four pipes: three drones and one chanter,"ona li sona e nasin pi **selo palisa kon** | They know how to play **the bagpipes**.
 **selo pi palisa luka** li ken tan ma Tuki. | **Bagpipes** could be from Türkiye. 
 jan li kalama e **ilo kalama kon selo** lon nena  | Someone is playing **the bagpipes** on the hill."
-0,jan Lisente,ball,,1,"sike, sike musi",a spherical object small enough to be held in hand,"musi la jan li noka e **sike** tawa poki ni sinpin. | In the game, you kick the **ball** to that goal in front of us."
-0,jan Niwe,ball,,2,"sona, sona len",inside knowledge about a certain field,**sona len** sina li wawa! | Your **ball knowledge** is elite!
-0,lipamanka,bamboo,,,kasi palisa,a long segmented plant indigenous to Asia ,"sina sona ala sona e ni: **kasi palisa** li lili, la jan li ken moku e ona a! | Did you know that very young **bamboo** is edible?"
-0,jan Lakuse,banana,,,kili palisa jelo,"a long, yellow-skinned fruit","tomo soweli pi pona sijelo li pana e **kili palisa jelo** pi mani ala la jan Sojana li kama jo e kili ni luka tu. | The vet was giving out free **bananas,** so Johanna took seven. 
+0,jan Lisente,ball,n,1,"sike, sike musi",a spherical object small enough to be held in hand,"musi la jan li noka e **sike** tawa poki ni sinpin. | In the game, you kick the **ball** to that goal in front of us."
+0,jan Niwe,ball,n,2,"sona, sona len",inside knowledge about a certain field,**sona len** sina li wawa! | Your **ball knowledge** is elite!
+0,lipamanka,bamboo,n,1,kasi palisa,a long segmented plant indigenous to Asia ,"sina sona ala sona e ni: **kasi palisa** li lili, la jan li ken moku e ona a! | Did you know that very young **bamboo** is edible?"
+0,jan Lakuse,banana,n,1,kili palisa jelo,"a long, yellow-skinned fruit","tomo soweli pi pona sijelo li pana e **kili palisa jelo** pi mani ala la jan Sojana li kama jo e kili ni luka tu. | The vet was giving out free **bananas,** so Johanna took seven. 
 mi esun e **kili palisa** sin laso li weka e ona. |  I bought green **bananas**, then forgot about them. 
 sona sina la, moku pi **kili palisa** pimeja li ken ala ken pakala e jan? | Do you know whether black **bananas** are safe to eat?"
-0,ijo vivi,bare,,,taso,"mere, [only]",mi pali e tomo suli kepeken luka mi **taso**! | I built a house with my **bare** hands!
-0,ijo vivi,bare,,,len ala,"naked, uncovered","ona li **len ala** e sijelo ona lon ma jelo pi poka telo. | He showed off his **bare** chest at the beach.
+0,ijo vivi,bare,adj,1,taso,"mere, [only]",mi pali e tomo suli kepeken luka mi **taso**! | I built a house with my **bare** hands!
+0,ijo vivi,bare,adj,2,len ala,"naked, uncovered","ona li **len ala** e sijelo ona lon ma jelo pi poka telo. | He showed off his **bare** chest at the beach.
 sona lon li kama **len ala** tawa mi la mi pilin nasa wawa. | With the truth laid **bare** before my eyes, I was mortified."
-0,ijo vivi,barely,,,poka tawa … ala,[almost] not,"mani mi li lili ike li **poka tawa** ni: mi ken **ala** pana e mani wile tawa tomo mi. | I **barely** have enough money to pay my rent.
+0,ijo vivi,barely,adv,1,poka tawa … ala,[almost] not,"mani mi li lili ike li **poka tawa** ni: mi ken **ala** pana e mani wile tawa tomo mi. | I **barely** have enough money to pay my rent.
 monsuta laso li pakala e mi la mi kama **poka tawa** moli. | I only **barely** survived the creeper explosion."
-0,ijo vivi,bark,n,1,mu (soweli),"loud, sudden vocalization made by dogs and other canines, typically expressing either hostility or playfulness","soweli mi li pilin monsuta tan kalama suli li kama **mu** suli. | My dog got scared by the loud noise and started **barking** loudly.
+0,ijo vivi,bark,v,1,mu (soweli),"loud, sudden vocalization made by dogs and other canines, typically expressing either hostility or playfulness","soweli mi li pilin monsuta tan kalama suli li kama **mu** suli. | My dog got scared by the loud noise and started **barking** loudly.
 sina wile seme la sina kama **mu** pi mute ni? | How come you're **barking** so much? Do you want something?"
-0,ilo Miten,bark,n,2,"selo, selo kiwen, selo kasi; kiwen",hard outside of a tree,"soweli mute li weka e **selo** tan kasi suli li moku e ona. | Many animals peel the bark from trees and eat it.
+0,ilo Miten,bark,n,1,"selo, selo kiwen, selo kasi; kiwen",hard outside of a tree,"soweli mute li weka e **selo** tan kasi suli li moku e ona. | Many animals peel the **bark** from trees and eat it.
 pipi la **kiwen** li ken awen e kasi. | **Bark** can protect trees from bugs."
 0,"pakala Mapuju, jan Lakuse",base,n,1,anpa,"the bottom, supporting edge of something",**anpa** pi sitelen jan kiwen li pakala la ona li ken ala awen sinpin li tawa anpa taso. | The mannequin's **base** is broken so it just falls over. 
-0,jan Lakuse,base,,2,tomo,a strategically-located structure that holds resources,"lon anpa pi nena Somolama la jan Masa li lape lon **tomo.** | Marshall slept at the **base** located at the bottom of Mount Everest.
+0,jan Lakuse,base,n,2,tomo,a strategically-located structure that holds resources,"lon anpa pi nena Somolama la jan Masa li lape lon **tomo.** | Marshall slept at the **base** located at the bottom of Mount Everest.
 ma Mewika li wile len e sona ni: **tomo** ona li lon ma Akensina. | The United States wants to hide that they have a **base** operating in Argentina. "
-0,lipamanka,base on,v,,"tan, pali tan ",to design with something as a prototype,mi **pali** e ilo ni **tan** sitelen pi jan Pensiman. | I **based** this tool **on** Benjamin's designs.
-7,lipamanka,based,adj,,pona,politically aligned with the speaker (originally from 4chan) ,nasin ona li **pona** a. | She has **based** opinions.
+0,lipamanka,base on,v,1,"tan, pali tan ",to design with something as a prototype,mi **pali** e ilo ni **tan** sitelen pi jan Pensiman. | I **based** this tool **on** Benjamin's designs.
+7,lipamanka,based,adj,1,pona,politically aligned with the speaker (originally from 4chan) ,nasin ona li **pona** a. | She has **based** opinions.
 5,jan Saki,basic,adj,1,"open, noka",essential to something larger,"sina pali lon nanpa nimi la, o sona sin e sona **open** nanpa. | When working with variables, recall your **basic** math knowledge.
 ale ni li ijo **noka** tawa ijo ale. | These elements are the **basic** building blocks of all matter."
 5,jan Saki,basic,adj,2,"nasa ala, cf. [simple], [plain]",without complexity,"sina jo ala e wile wan la, mi o pana e telo wawa pi **nasa ala**. | If you don't know exactly what you want, I'll make you a **basic** coffee."
 5,jan Saki,basic,adj,3,wile e sona lili,[easy] to learn,"a, sina jan sin anu seme? mi o pana e sona ni tawa sina: ona li **wile e sona lili taso**. | Oh, you're new? I'll just show you the **basics**."
 0,lipamanka,bat,n,1,waso,a flying mammal,"**waso** li mu, la ona li ken lukin kute. | When **bats** make noises, they can see with their ears. "
 0,lipamanka,bat,n,2,palisa,a large stick used for baseball and as a weapon,mi utala **palisa** e sina lon tenpo ni: sina toki jaki e mije mi. | I'll hit you with my **bat** the moment you talk shit about my husband. 
-0,lipamanka,bat,v,2,pini (sike) e lukin,(of an eye) to close (often repeatedly),"meli lili li **pini sike e lukin** ona la o sona e ni: ona li ken ala pali ike. | When a young girl **bats** her eyes at you, you know that she can do no wrong. "
-0,lipamanka,bat (away) ,v,1,luka,to push something away with the hand in quick motions,mi **luka** e sina tan ni: mi wile weka e sina. | I'm **batting** you away because I want you to go away. 
-0,lipamanka,bath,n,,poki telo,"a receptacle for cleaning one's body, typically while reclined","mi lon **poki telo** la mi ken ala toki uta tan nasa. | I'm in the **bath,** so I won't join voice chat because that would be weird. "
-0,lipamanka,bathe,v,,telo e,to [clean] one's body while reclined,"mi **telo e mi** la kon mi li pona tawa nena. | When I **bathe**, I smell good."
-0,lipamanka,bathroom,n,,"tomo jaki, tomo telo",a room deticated to removal of waste from inside one's body and grime from the flesh,"suno ni la mi tawa **tomo jaki** lon tenpo mute ale tu tu, taso sina ken ala sona e tan. | Today I went to the **bathroom** two thousand and four times, but you're not allowed to know why. "
-0,ijo vivi,battle,,,utala (suli),"fight, especially at scale or in military contexts",jan li moli lon **utala** anu seme? | Did people die in the **battle**?
+0,lipamanka,bat an eye,v,1,pini (sike) e lukin,to close (often repeatedly),"meli lili li **pini sike e lukin** ona la o sona e ni: ona li ken ala pali ike. | When a young girl **bats her eyes** at you, you know that she can do no wrong. "
+0,lipamanka,bat away,v,1,luka,to push something away with the hand in quick motions,mi **luka** e sina tan ni: mi wile weka e sina. | I'm **batting** you **away** because I want you to go away. 
+0,lipamanka,bath,n,1,poki telo,"a receptacle for cleaning one's body, typically while reclined","mi lon **poki telo** la mi ken ala toki uta tan nasa. | I'm in the **bath,** so I won't join voice chat because that would be weird. "
+0,lipamanka,bathe,v,1,telo e,to [clean] one's body while reclined,"mi **telo e mi** la kon mi li pona tawa nena. | When I **bathe**, I smell good."
+0,lipamanka,bathroom,n,1,"tomo jaki, tomo telo",a room deticated to removal of waste from inside one's body and grime from the flesh,"suno ni la mi tawa **tomo jaki** lon tenpo mute ale tu tu, taso sina ken ala sona e tan. | Today I went to the **bathroom** two thousand and four times, but you're not allowed to know why. "
+0,ijo vivi,battle,"n, v",1,utala (suli),"fight, especially at scale or in military contexts",jan li moli lon **utala** anu seme? | Did people die in the **battle**?
 6,kala Asi,be,v,1,∅,linking verb (copula),"mi wile moku. | I **am** hungry.
 sina o sina. | Just **be** yourself. "
 6,"kala Asi, lipamanka",be,v,2,lon,exist (at a location),"mi pilin la mi **lon**. | I think, therefore I **am**.
 mi wile **lon** supa pi jan majuna. | I want **to be** at the grown up's table."
 6,ijo vivi,be,v,3,(wile e) mani,cost,sinpin ilo sin li **wile e mani** TWA taso! | The new TV **is** only 300 euros!
-0,"ijo vivi, jan Tepo",be made of,v,,∅; jan li pali kepeken...; sijelo li ...,indicating material or means of manufacture,"sinpin ni li kiwen wawa la mi ken ala pakala e ona. | The door **is made of** solid steel, so we won't be able to break it down.
+0,pakala Mapuju,be able to,v,1,ken,"having the capability, skill, strength, or power to do something",mi wile **ken** toki Nijon. | I want to **be able to** speak Japanese.
+0,"ijo vivi, jan Tepo",be made of,v,1,∅; jan li pali kepeken...; sijelo li ...,indicating material or means of manufacture,"sinpin ni li kiwen wawa la mi ken ala pakala e ona. | The door **is made of** solid steel, so we won't be able to break it down.
 jan li **pali e** poki ni **kepeken** linja kasi a. | This basket **is made of** straw.
 mute nanpa wan la, **sijelo** jan li telo. | Primarily, humans **are made of** water."
 3,jan Lakuse,bear,n,1,"soweli, soweli suli","a large mammal with shaggy fur, a small tail, and flat feet","mi kama alasa e **soweli**. | We're going on a **bear** hunt.
@@ -241,7 +248,7 @@ o luka ala e **soweli suli**. | Don't touch the **bear**."
 3,jan Lakuse,bear,v,1,"jo, lon, awen","to carry or withstand, literally","jan Santa li **jo** e ilo musi mute. | Santa **bears** many presents.
 jan lili tu wan li **lon insa** pi jan mama. | The expecting parent is **bearing** triplets."
 3,jan Lakuse,bear,v,2,"jo, lon, awen","to carry or withstand, figuratively",noka ona li **awen** e linja kipisi pi tenpo ike pakala ona. | Her legs **bear** the scars of her trauma.
-0,(via Sonja Lang),beast,,,"soweli (suli), soweli (ike)",[animal] characterized as large and terrifying,**soweli** wawa li alasa utala e kulupu. | The strong **beast** tried to attack the group.
+0,(via Sonja Lang),beast,n,1,"soweli (suli), soweli (ike)",[animal] characterized as large and terrifying,**soweli** wawa li alasa utala e kulupu. | The strong **beast** tried to attack the group.
 0,ijo vivi,beat,v,1,"luka (pakala), utala (luka)","to hit, strike with the intent to hurt",pilin wawa a li lon mi la mi kama **utala luka** e sinpin pi tomo mi. | I was so filled with anger that I started **beating** the walls of my room.
 0,ijo vivi,beat,v,2,"anpa, wawa tawa ...",to defeat,"mi alasa mute la mi ken ala a **anpa** e jan mi lon musi Mesi. | Try as I might, I just can't **beat** my sister in Smash.
 mi pini e musi la nanpa mute mute luka tu li kama. sina ken ala ken **wawa tawa** ni a? | I finished the game with 47 points. I bet you can't **beat** THAT!"
@@ -250,89 +257,94 @@ mi pini e musi la nanpa mute mute luka tu li kama. sina ken ala ken **wawa tawa*
 pilin mi li **tawa** sama kalama wawa. | My heart is **beating** like a drum."
 0,ijo vivi,beat,n,1,"kalama; (nasin) tenpo, (pilin) tenpo",rhythmic [music]; the part of music that provides a sense of rhythm,"aa. **kalama** ni li musi a. | Ahh, this **beat** is funky!
 **pilin tenpo** li wawa lon kalama ni la ona li pona a tawa ni: mi tawa e sijelo mi lon nasin tenpo ona. | That song has a very strong **beat**, which makes it great to dance to."
-3,"kala Asi, waso Keli",beautiful,adj,,"pona, suwi, (tawa) lukin","pleasant, specifically visually",nasin linja la mi kama lon ma kasi pi **pona lukin**. | The bending road led us through a **beautiful** valley of flowers.
-3,"kala Asi, waso Keli",beautiful,adj,,"pona, suwi (tawa) {kute, pilin, ...}",pleasant (including in nonvisual ways),mi kute e kalama pi jan Petopen. ona li **pona** a **tawa kute** mi. | I listened to Beethoven's most **beautiful** sonata.
-3,jan Lakuse,beautiful,adj,,wawa,aesthetically exciting,"a, ilo sina li pali kepeken tenpo lili. pali **wawa** a!  | Wow, your code is so efficient. **Beautiful** work!"
-0,ijo vivi,beauty,,,"(pilin) suwi, ijo suwi","pleasantness, prettiness","poka ale la mi lukin e **ijo suwi**. | I saw **beauty** all around me.
+3,"kala Asi, waso Keli",beautiful,adj,1,"pona, suwi, (tawa) lukin","pleasant, specifically visually",nasin linja la mi kama lon ma kasi pi **pona lukin**. | The bending road led us through a **beautiful** valley of flowers.
+3,"kala Asi, waso Keli",beautiful,adj,2,"pona, suwi (tawa) {kute, pilin, ...}",pleasant (including in nonvisual ways),mi kute e kalama pi jan Petopen. ona li **pona** a **tawa kute** mi. | I listened to Beethoven's most **beautiful** sonata.
+3,jan Lakuse,beautiful,adj,3,wawa,aesthetically exciting,"a, ilo sina li pali kepeken tenpo lili. pali **wawa** a!  | Wow, your code is so efficient. **Beautiful** work!"
+0,ijo vivi,beauty,n,1,"(pilin) suwi, ijo suwi","pleasantness, prettiness","poka ale la mi lukin e **ijo suwi**. | I saw **beauty** all around me.
 jan li lukin e toki **suwi** wawa la tenpo la ona li sona ala toki e suwi ona tawa jan ante. | It can be difficult to explain the **beauty** of a poem to others."
+,kala Asi,beauty,n,2,jan suwi,someone who is beautiful,pimeja la **jan suwi** mute li lon poka ale mi. | Tonight I find myself surrounded by **beauties**.
 8,kala Asi,because,conj,1,"tan ni, ni la",for the reason that,"mi o esun e ilo telo sin **tan ni**: ike la ilo mi li pana lili e telo lon tenpo ale. | I need to purchase a new kitchen tap, **because** mine leaks constantly."
 0,kala Asi,because of,prep,1,tan,"on account of, for the purpose of",mi tawa tomo mama mi **tan** moku. | I'm visiting my parents **because of** food.
-0,ijo vivi,become,,,kama,"turn into, change",mi wile ala **kama** sama mama mi. | I don't want to **become** like my father.
-2,jan Lakuse,bed,,,supa lape,a surface to sleep on,soweli li pakala e len pi **supa lape** kepeken luka ona. | The cat rips up the **bed**'s blankets using its claws.  
-27,"ijo vivi, (via sona pona)",before,prep,,… la (ijo) li (awen) kama ala,occuring when something else hasn't happened yet,"mi kama la jan **li awen pali ala**. | I arrived **before** people started working.
+0,ijo vivi,become,v,1,kama,"turn into, change",mi wile ala **kama** sama mama mi. | I don't want to **become** like my father.
+2,jan Lakuse,bed,n,1,supa lape,a surface to sleep on,soweli li pakala e len pi **supa lape** kepeken luka ona. | The cat rips up the **bed**'s blankets using its claws.  
+27,"ijo vivi, (via sona pona)",before,prep,1,… la (ijo) li (awen) kama ala,occuring when something else hasn't happened yet,"mi kama la jan **li awen pali ala**. | I arrived **before** people started working.
 o weka lon **tenpo** ni: sewi li **pimeja ala**. | Leave **before** it gets dark."
-0,ijo vivi,beg,,,(toki e) wile (wawa),"to request, ask for something in desperation, especially money","mi **wile wawa** e ni: jan li moli ala e mi. | I was **begging** for my life.
+0,ijo vivi,beg,v,1,(toki e) wile (wawa),"to request, ask for something in desperation, especially money","mi **wile wawa** e ni: jan li moli ala e mi. | I was **begging** for my life.
 sin la mi o **toki e wile mani** tawa kulupu. | Looks like I'll have to start **begging** again."
-0,kala Asi,begin,,,open,to make ongoing,tenpo moku o **open**. | Let the feast **begin**.
-0,kala Asi,begin,,,kama,to take the first step of an activity,"ilo li pana e suno laso la ilo tu li **kama** tawa. | As the light turned green, the two cars **began** to race."
-2,ijo vivi,behind,prep,,"lon monsi, lon pini",at the back of,"mi lon pini pi kulupu wile li awen **lon monsi** pi jan mute a. | I'm at the back of the queue, waiting **behind** a staggering amount of people."
-2,ijo vivi,behind,prep,,lon weka,in the absence of,o toki ike ala e mi **lon weka** mi! | Quit talking **behind** my back!
-2,ijo vivi,behind,prep,,"tan, kama e",indicating origin,seme a li **kama e** nasin ike ni? | Who the hell is **behind** this botched idea?
-2,ijo vivi,behind,adj,,pali (sin) ala,overdue,mi **kama ala pali** tomo ale. | I'm a bit **behind** on housework.
-5,kala Asi,believe,v,,pilin,"to opine, think, reckon, accept as true","jan mute li **pilin** e ni: kulupu la ante nasin li kama. | Many **believe** the tide of change in society is coming. 
+0,kala Asi,begin,v,1,open,to make ongoing,tenpo moku o **open**. | Let the feast **begin**.
+0,kala Asi,begin,v,2,kama,to take the first step of an activity,"ilo li pana e suno laso la ilo tu li **kama** tawa. | As the light turned green, the two cars **began** to race."
+2,ijo vivi,behind,prep,1,"lon monsi, lon pini",at the back of,"mi lon pini pi kulupu wile li awen **lon monsi** pi jan mute a. | I'm at the back of the queue, waiting **behind** a staggering amount of people."
+2,ijo vivi,behind,prep,2,lon weka,in the absence of,o toki ike ala e mi **lon weka** mi! | Quit talking **behind** my back!
+2,ijo vivi,behind,prep,3,"tan, kama e",indicating origin,seme a li **kama e** nasin ike ni? | Who the hell is **behind** this botched idea?
+2,ijo vivi,behind,adj,1,pali (sin) ala,overdue,mi **kama ala pali** tomo ale. | I'm a bit **behind** on housework.
+5,kala Asi,believe,v,1,pilin,"to opine, think, reckon, accept as true","jan mute li **pilin** e ni: kulupu la ante nasin li kama. | Many **believe** the tide of change in society is coming. 
 mi kute ala e jan ante. **pilin** mi a la ken mi li wawa. | No matter what others say, I **believe** in my abilities."
-0,jan Lakuse,believe ,v,,la,in the opinion of,"mi **la** jan moli li tawa ala ma sewi. | I **believe** dead people don't go to heaven.
+0,jan Lakuse,believe ,v,2,la,in the opinion of,"mi **la** jan moli li tawa ala ma sewi. | I **believe** dead people don't go to heaven.
 nasin sewi Momon la jan sewi mama en jan sewi lili li toki tawa jan Sosa Si. | Mormonism believes that Heavenly Father and Jesus Christ spoke to Joseph Smith. "
-0,lipamanka,bell,n,,"ilo mu, ilo kalama",an percussive instrument that makes a high pitched sound,"ma la tomo sewi suli la jan li tawa e **ilo mu.** | Somewhere, in some cathedral, someone's ringing **bells.**"
-0,lipamanka,bellow,v,,"mu wawa, toki wawa",to speak with force,"jan suli li toki wawa. ""mi wile e telo loje pi jan pi ma Inli a!"" | The giant **bellowed,** ""I want the blood of an Englishman!"""
-0,ijo vivi,belong,,,∅,to be [own]ed by,ni li ilo pi jan Lili. | That laptop **belongs** to Lilit.
-0,ijo vivi,belong,,,"o lon, pona tawa",to be welcome (in a community),"mi o **lon ala** kulupu musi ni. | I don't **belong** here, in all these festivities.
+0,lipamanka,bell,n,1,"ilo mu, ilo kalama",an percussive instrument that makes a high pitched sound,"ma la tomo sewi suli la jan li tawa e **ilo mu.** | Somewhere, in some cathedral, someone's ringing **bells.**"
+0,lipamanka,bellow,v,1,"mu wawa, toki wawa",to speak with force,"jan suli li toki wawa. ""mi wile e telo loje pi jan pi ma Inli a!"" | The giant **bellowed,** ""I want the blood of an Englishman!"""
+0,ijo vivi,belong,v,1,∅,to be [own]ed by,ni li ilo pi jan Lili. | That laptop **belongs** to Lilit.
+0,ijo vivi,belong,v,2,"o lon, pona tawa",to be welcome (in a community),"mi o **lon ala** kulupu musi ni. | I don't **belong** here, in all these festivities.
 sina ale li pana wawa e pilin ni: mi **pona tawa** sina. | Y'all really make me feel like I **belong**."
-0,ijo vivi,below,,,lon anpa,on the underside of,jan mute li toki e ni: mani suli li **lon anpa** pi tomo ni. | They say that a great treasure is buried **below** that building.
-0,ijo vivi,beneath,,,lon anpa,on the underside of,kule wawa li **lon anpa** pi suno suli. | Colors glowed vividly **beneath** the chandelier.
-0,ijo vivi,beneath,,,"anpa, ∅",lower in social status,mi wile ala pali jaki. mi jan anpa ala. | That sort of cleaning work is **beneath** me.
-0,lipamanka,berbere,n,,ko loje pi ma Isijopija,a red Ethiopian spice blend made from whole dried chilis and a variety of Ethiopian spices ,jan pi ma Isijopija ala li sona ala pali e **ko loje**. ona li pilin e ni: ko loje ni li sama ko loje pi ma ante. ni li lon ala. | Non-Ethiopians don't know how to make **berbere.** They think that this red spice blend is like any other country's red spice blend. This is not true. 
-0,ijo vivi,beside,,,lon poka,next to,supa lili li **lon poka** pi supa lape. | There's a small table **beside** the bed.
-0,soweli Lapate,besides,,,kin la,"[also], [furthermore], in addition to","**kin la**, mi o pali lon tenpo suno ni. | **Besides**, I have to work today."
-10,lipamanka,best,adj,,"nanpa wan, sewi",of the highest quality,"ni li nasin **nanpa wan** pi pali tomo. | This is the **best** way to build a house. 
+0,ijo vivi,below,prep,1,lon anpa,on the underside of,jan mute li toki e ni: mani suli li **lon anpa** pi tomo ni. | They say that a great treasure is buried **below** that building.
+0,ijo vivi,beneath,prep,1,lon anpa,on the underside of,kule wawa li **lon anpa** pi suno suli. | Colors glowed vividly **beneath** the chandelier.
+0,ijo vivi,beneath,prep,2,"anpa, ∅",lower in social status,mi wile ala pali jaki. mi jan **anpa** ala. | That sort of cleaning work is **beneath** me.
+0,lipamanka,berbere,n,1,ko loje pi ma Isijopija,a red Ethiopian spice blend made from whole dried chilis and a variety of Ethiopian spices ,jan pi ma Isijopija ala li sona ala pali e **ko loje**. ona li pilin e ni: ko loje ni li sama ko loje pi ma ante. ni li lon ala. | Non-Ethiopians don't know how to make **berbere.** They think that this red spice blend is like any other country's red spice blend. This is not true. 
+0,ijo vivi,beside,prep,1,lon poka,next to,supa lili li **lon poka** pi supa lape. | There's a small table **beside** the bed.
+0,soweli Lapate,besides,adv,1,kin la,"[also], [furthermore], in addition to","**kin la**, mi o pali lon tenpo suno ni. | **Besides**, I have to work today."
+10,lipamanka,best,adj,1,"nanpa wan, sewi",of the highest quality,"ni li nasin **nanpa wan** pi pali tomo. | This is the **best** way to build a house. 
 sona sina li **sewi.** | You know **best.**"
-1,ijo vivi,best friend,n,,"(jan) suli, (jan) poka (suli, wawa)",an emotionally close person deemed important; an especially important [friend],"jan Wansin en jan Ili li **poka wawa**, li ijo mute lon poka. | Wenjing and Yili are **best friends** and do many things together.
+1,ijo vivi,best friend,n,1,"(jan) suli, (jan) poka (suli, wawa)",an emotionally close person deemed important; an especially important [friend],"jan Wansin en jan Ili li **poka wawa**, li ijo mute lon poka. | Wenjing and Yili are **best friends** and do many things together.
 sina sona ala sona e ni: sina **suli mute tawa** mi? | Do you know that you're my **best friend**?"
-3,jan Saki,better,,,pona tawa ...,"of higher quality, more [good]","nasin sina li pona; taso, nasin mi li **pona** wawa **tawa** nasin sina. | Your method is good, but my method is much **better** (**than** yours)."
-2,ilo Tani,between,prep,,lon insa,in the middle of,mi **lon insa** pi kasi walo pi kasi loje. | I'm **between** the white bush and the pink bush.
-2,ijo vivi,beyond,,,"lon poka ante, lon weka",on the far side of,o awen ala tawa **lon weka** pi sitelen ni. | No swimming **beyond** this point.
-2,ijo vivi,beyond,,,sona ala,outside the understanding of,mi **ken ala sona** e tan pi nasa ona. | It's **beyond** me why she's acting so strange.
-5,"jan Tene, ijo vivi",big,adj,,suli,of great size or extent,"soweli **suli** ike li alasa moku e meli lili pi len lawa loje. | The **Big** Bad Wolf is trying to eat Little Red Riding Hood.
+3,jan Saki,better,adj,1,pona tawa ...,"of higher quality, more [good]","nasin sina li pona; taso, nasin mi li **pona** wawa **tawa** nasin sina. | Your method is good, but my method is much **better** (**than** yours)."
+2,ilo Tani,between,prep,1,lon insa,in the middle of,mi **lon insa** pi kasi walo pi kasi loje. | I'm **between** the white bush and the pink bush.
+2,ijo vivi,beyond,prep,1,"lon poka ante, lon weka",on the far side of,o awen ala tawa **lon weka** pi sitelen ni. | No swimming **beyond** this point.
+2,ijo vivi,beyond,prep,2,sona ala,outside the understanding of,mi **ken ala sona** e tan pi nasa ona. | It's **beyond** me why she's acting so strange.
+5,"jan Tene, ijo vivi",big,adj,1,suli,of great size or extent,"soweli **suli** ike li alasa moku e meli lili pi len lawa loje. | The **Big** Bad Wolf is trying to eat Little Red Riding Hood.
 ni li **suli** ala tawa mi. | No **big deal**."
-2,kala Asi,bird,n,,waso,"warm-blooded animal, usually having wings and feathers",mi tawa lon ma kasi la mi kama lukin e **waso** nasa. | I witnessed a rare **bird** today while walking in the park. 
-22,"ijo vivi, pakala Mapuju",birthday,n,,"tenpo (suli) {mi, sina, pi jan ...}, sike sin",date and celebration centered on the birth of a particular person,"♪ **tenpo sina** li lon, **tenpo sina** li lon! ♪ | ♪ Happy **birthday** to you, **happy birthday** to you! ♪
+2,kala Asi,bird,n,1,waso,"warm-blooded animal, usually having wings and feathers",mi tawa lon ma kasi la mi kama lukin e **waso** nasa. | I witnessed a rare **bird** today while walking in the park. 
+22,"ijo vivi, pakala Mapuju",birthday,n,1,"tenpo (suli) {mi, sina, pi jan ...}, sike sin",date and celebration centered on the birth of a particular person,"♪ **tenpo sina** li lon, **tenpo sina** li lon! ♪ | ♪ Happy **birthday** to you, **happy birthday** to you! ♪
 tenpo poka la mi kama e kulupu musi suli tawa mi! sina wile ala wile kama? | Soon, I'm throwing a big party for my birthday! Do you want to come?
 sina **sike sin** e suno lon tenpo seme? | When is your **birthday**?
 o **sike** pona! **sike sin** sina o pona a. | Happy **birthday**! Have a great **birthday**."
-0,jan Lakuse,bit,n,,lili,slightly,"""musi li pona ala pona tawa sina?"" ""**lili**."" |  ""Did you enjoy the show?"" ""A **bit**."" "
-0,jan Saki,bit,n,,"wan (sona), wan nanpa",unit of information,ilo nanpa li sona e nanpa kepeken kulupu pi **wan** luka tu wan. | Computers store data in groups of 8 **bits**.
-0,ijo vivi,bitch,,,"(jan) ike, (jan) utala","disagreeable, aggressive person, often a woman",o kama **utala** ala a tan toki mi! | Would you stop being such a **bitch** about this!?
-0,ijo vivi,bite,v,,uta (pakala),to use one's teeth to hurt or damage,sona sin suli: jan li **uta pakala** e soweli. | Breaking news: man **bites** dog.
-0,ijo vivi,bite,n,,moku (lili),"a small amount of food, as much as fits in one's mouth",mi **moku lili** e pan. | I took a **bite** from the sandwich.
-0,(via kala Asi),bitter,,,jaki,"(of food) having a harsh, disagreeable taste","sina seli e kili la ona li kama **jaki** ala tawa uta. | If you cook cranberries, they stop tasting **bitter**."
-0,ijo vivi,bitter,,,pilin ike tawa {jan},"(of a person) resentful, spiteful",jan li awen **pilin ike tawa mi** tan tenpo weka ni: mi toki ike e ona. | He's still **bitter** over that one time I insulted him long ago.
-3,mun Nanseki,black,n,,pimeja,a dark color/shade ,"sina luka e mun lon open pi lipu ni la lipu li kama **pimeja**. | If you click the moon at the top of this page, it becomes **black**."
-0,ijo vivi,blame,,,toki la ... li pakala,to claim that someone is responsible for a misdeed,mi en ona kin a li pakala! taso **toki** ona **la pakala li tan** mi taso. | We both fucked up! But now she's **blaming** it all on me.
-0,lipamanka,bland,adj,,ala tawa uta,lacking flavor,moku ni li **ala tawa uta** mi. | This food is **bland** to me. 
-0,ijo vivi,bleed,,,"pana e telo {sijelo, loje}, ...",to release [blood],pakala li lon noka mi li **pana e telo** mute. | The wound on my knee is **bleeding** profusely.
-0,ijo vivi,blend,,,wan,"to mix, merge","ilo li ko e kili li **wan** e ona. | The smoothie zhoozhed and **blended** the fruits.
+0,jan Lakuse,bit,n,1,lili,slightly,"""musi li pona ala pona tawa sina?"" ""**lili**."" |  ""Did you enjoy the show?"" ""A **bit**."" "
+0,jan Saki,bit,n,2,"wan (sona), wan nanpa",unit of information,ilo nanpa li sona e nanpa kepeken kulupu pi **wan** luka tu wan. | Computers store data in groups of 8 **bits**.
+0,ijo vivi,bitch,n,1,"(jan) ike, (jan) utala","disagreeable, aggressive person, often a woman",o kama **utala** ala a tan toki mi! | Would you stop being such a **bitch** about this!?
+0,ijo vivi,bite,v,1,uta (pakala),to use one's teeth to hurt or damage,sona sin suli: jan li **uta pakala** e soweli. | Breaking news: man **bites** dog.
+0,ijo vivi,bite,n,1,moku (lili),"a small amount of food, as much as fits in one's mouth",mi **moku lili** e pan. | I took a **bite** from the sandwich.
+0,(via kala Asi),bitter,adj,1,jaki,"(of food) having a harsh, disagreeable taste","sina seli e kili la ona li kama **jaki** ala tawa uta. | If you cook cranberries, they stop tasting **bitter**."
+0,ijo vivi,bitter,adj,2,pilin ike tawa {jan},"(of a person) resentful, spiteful",jan li awen **pilin ike tawa mi** tan tenpo weka ni: mi toki ike e ona. | He's still **bitter** over that one time I insulted him long ago.
+3,mun Nanseki,black,n,1,pimeja,a dark color/shade ,"sina luka e mun lon open pi lipu ni la lipu li kama **pimeja**. | If you click the moon at the top of this page, it becomes **black**."
+0,ijo vivi,blame,v,1,toki la ... li pakala,to claim that someone is responsible for a misdeed,mi en ona kin a li pakala! taso **toki** ona **la pakala li tan** mi taso. | We both fucked up! But now she's **blaming** it all on me.
+0,lipamanka,bland,adj,1,ala tawa uta,lacking flavor,moku ni li **ala tawa uta** mi. | This food is **bland** to me. 
+0,ijo vivi,bleed,v,1,"pana e telo {sijelo, loje}, ...",to release [blood],pakala li lon noka mi li **pana e telo** mute. | The wound on my knee is **bleeding** profusely.
+0,ijo vivi,blend,v,1,wan,"to mix, merge","ilo li ko e kili li **wan** e ona. | The smoothie zhoozhed and **blended** the fruits.
 sina ken **wan** pona e nasin sitelen pi ante mute. | You're good at **blending** very different visual styles."
-3,jan Niwe,bless,v,,"pana e pona (tawa), pana e pona sewi (tawa)","to confer favor upon something, usually relating to a god or religion","mama mi li **pana e pona** tawa nasin mi. | My parents **blessed** my journey.
+3,jan Niwe,bless,v,1,"pana e pona (tawa), pana e pona sewi (tawa)","to confer favor upon something, usually relating to a god or religion","mama mi li **pana e pona** tawa nasin mi. | My parents **blessed** my journey.
 jan pi toki sewi li **pana e pona sewi** tawa pan. | The priest **blessed** the bread."
-0,ijo vivi,blind,,,"ken lukin {lili, ala}",having limited or no vision,jan li **ken ala lukin** la ona li ken wile pilin e ma pi sinpin ona kepeken palisa. | Some **blind** people use a probing cane.
-3,"ilo Tani, pakala Mapuju",blood,n,,"telo, telo loje, telo sijelo","a liquid flowing in the bodies of many types of animals, typically red","mi tu e kili kepeken ilo la ilo li pakala a e selo mi, la **telo loje** li kama. | I was cutting a fruit with a knife when the knife cut through my skin and made **blood** come out.
+0,ijo vivi,blind,adj,1,"ken lukin {lili, ala}",having limited or no vision,jan li **ken ala lukin** la ona li ken wile pilin e ma pi sinpin ona kepeken palisa. | Some **blind** people use a probing cane.
+,kala Asi,blind,v,1,weka e ken lukin,to make temporarily or permanently blind,ilo walo li **weka e ken lukin** tan jan utala lon tenpo lili. | The flashbang temporarily **blinds** your opponent.
+3,"ilo Tani, pakala Mapuju",blood,n,1,"telo, telo loje, telo sijelo","a liquid flowing in the bodies of many types of animals, typically red","mi tu e kili kepeken ilo la ilo li pakala a e selo mi, la **telo loje** li kama. | I was cutting a fruit with a knife when the knife cut through my skin and made **blood** come out.
 ilo utala pi jan Ka li pakala e selo pi luka ona la **telo sijelo** li kama lon ale pi supa anpa tomo. | When Kai's sword sliced through the skin on her hand, **blood** covered the floor of the room."
-0,ijo vivi,blow,,,pana e kon,to emit air from the mouth,o **pana e kon lete** tawa pakala noka. ni li lili e pilin pakala. | **Blow** on the leg wound to numb the pain.
-0,ijo vivi,blow,,,ike,"to be bad, to [suck]",musi ni li **ike a**!!! | This game **blows**!!!
-6,kala Asi,blue,adj,1a,laso,a shade of turquoise/grue; the color of the sky and of most water,luka mi li kama **laso** tan lete. | My hands are turning **blue** from the cold.
-6,kala Asi,blue,adj,1b,"laso sewi, laso telo",a shade of turquoise/grue as opposed to [green],"nasa la kasi ni li **laso sewi**. | Strangely, this plant has a **blue** tint."
+0,ijo vivi,blow,v,1,pana e kon,to emit air from the mouth,o **pana e kon lete** tawa pakala noka. ni li lili e pilin pakala. | **Blow** on the leg wound to numb the pain.
+0,ijo vivi,blow,v,2,ike,"to be bad, to [suck]",musi ni li **ike a**!!! | This game **blows**!!!
+6,kala Asi,blue,adj,1,laso,a shade of turquoise/grue; the color of the sky and of most water,luka mi li kama **laso** tan lete. | My hands are turning **blue** from the cold.
+6,kala Asi,blue,adj,1a,"laso sewi, laso telo",a shade of turquoise/grue as opposed to [green],"nasa la kasi ni li **laso sewi**. | Strangely, this plant has a **blue** tint."
 6,kala Asi,blue,adj,2,pilin ike,"melancholic, sad",sina **pilin ike** tawa seme? | What's the point of feeling **blue**?
-0,lipamanka,blues,,,nasin kalama Pu; nasin kalama pi pilin ike,"a style of music originating in black communities in the South of the United States that has inherited qualities from spirituals, work songs, etc. (often called ""the blues"")",sina wawa nanpa wan lon **nasin kalama Pu.** | You're the best **blues** player ever. 
-0,ijo vivi,blush,,,(kama) loje,to turn red in the face out of emotion,toki suwi la **sinpin** ona li **kama loje**. | They **blushed** at the compliment.
-0,ilo Tani,board,,,sinpin,"a tall, wide, but thin piece of material, often wood",o sitelen e toki sina lon **sinpin**. | Write your answer up on the **board**.
-4,poni Kita,boat,n,,"ilo (tawa) telo, poki (tawa) telo, tomo (tawa) telo",water vehicle,"mi wile toki e wawa pi linja wan ni la mi tu e **ilo telo** ni! | To show you the power of this tape, I sawed this boat in half!"
+0,lipamanka,blues,n,1,nasin kalama Pu; nasin kalama pi pilin ike,"a style of music originating in black communities in the South of the United States that has inherited qualities from spirituals, work songs, etc. (often called ""the blues"")",sina wawa nanpa wan lon **nasin kalama Pu.** | You're the best **blues** player ever. 
+0,ijo vivi,blush,v,1,(kama) loje,to turn red in the face out of emotion,toki suwi la **sinpin** ona li **kama loje**. | They **blushed** at the compliment.
+,kala Asi,blush,n,1,(ko) loje,a powder to redden the cheeks or lips,"**ko loje** lili li lon sinpin sina la, pilin ona li kama pona tawa jan lukin. | Applying **blush** makes your face look happier."
+0,ilo Tani,board,n,1,sinpin,"a tall, wide, but thin piece of material, often wood",o sitelen e toki sina lon **sinpin**. | Write your answer up on the **board**.
+4,poni Kita,boat,n,1,"ilo (tawa) telo, poki (tawa) telo, tomo (tawa) telo",water vehicle,"mi wile toki e wawa pi linja wan ni la mi tu e **ilo telo** ni! | To show you the power of this tape, I sawed this boat in half!"
 0,jan Tene,body,n,1,sijelo,the physical structure of a living organism or inanimate object,taso kon toki pi jan Jesu li ni: tomo sewi li **sijelo** ona. | But Jesus was speaking of the temple of his **body**.
 0,jan Tene,body,n,2,insa,something's main or most important part,**insa** sitelen li toki e pilin ona pi suli nanpa wan. | The text's **body** states its most important ideas.
 0,jan Tene,body,n,3,kulupu,a collection or group,**kulupu** jan pi kama sona li pali e tenpo pi utala musi. | The student **body** organizes sports events.
 3,lipamanka,bomb,n,1,ilo pakala,an explosive,"jan li pali e nasin wan pi ma Pukin, la ona li kepeken **ilo pakala.** | While building the Brooklyn Bridge, workers used **bombs.**"
 3,lipamanka,bomb,n,2,"pona, epiku",something really cool ,len sina li **epiku.** | Your fit is **bomb**!
-3,lipamanka,bomb,v,,pakala (lon),to mess up (often on an exam) ,"a, mi **pakala lon** utala mi nanpa. | Ugh, I **bombed** my math quiz. "
-4,ijo vivi,bone,,,"kiwen, palisa, insa","rigid things inside the body, often elongated","ma seli la mi lukin e **palisa insa** pi soweli moli a! | In the desert, I saw the **bones** of a dead coyote!"
+,kala Asi,bomb,v,1,"utala, pakala",to attack using bombs,ma Mewika li awen wile ala kama **utala** ala e ma weka. | The United States just can't stop **bombing** distant countries.
+3,lipamanka,bomb,v,2,pakala (lon),to mess up (often on an exam) ,"a, mi **pakala lon** utala mi nanpa. | Ugh, I **bombed** my math quiz. "
+4,ijo vivi,bone,n,1,"kiwen, palisa, insa","rigid things inside the body, often elongated","ma seli la mi lukin e **palisa insa** pi soweli moli a! | In the desert, I saw the **bones** of a dead coyote!"
+,kala Asi,bone,v,1,unpa,to have sex,"jan Memiju o, sina **unpa** pona e mi kepeken palisa wawa sina. | O Memmius, well and slowly did you **bone** me, supine, day by day, with the whole of that beam."
 5,ilo Tani,book,n,,lipu,a collection of sheets of paper bound at an edge,**lipu** ni li pana e sona nanpa. | This **book** is about math.
 5,lipamanka,book,v,,kama e,to make a reservation,mi **kama e** tenpo kulupu lon tomo kala. | I'm **booking** a reservation at the sushi place. 
 0,ijo vivi,bookshelf,,,"poki lipu, supa lipu",container for books,"musi Manka la **poki lipu** li ken wawa e pali pi supa nasa pimeja. | In Minecraft, **bookshelves** can power up enchanting tables."
@@ -478,8 +490,8 @@ mi awen **alasa** lon e wile mi lon tenpo suli. | I've been **chasing** my dream
 0,ijo vivi,cheat,v,1,(len la) kepeken nasin ike,to secretly use an unfair or forbidden method in a game,"o **kepeken** ala **nasin ike**! sina ni la sina moli e musi! | Stop **cheating**! If you do it, it ruins the fun!
 kulupu li kama sona e **ike** ni: **len la** jan ni li ante e insa musi li suli e ken ona tawa. | He was caught **cheating** by modifying his client to increase his movement speed."
 0,ijo vivi,cheat,v,2,unpa e jan ante li toki ala; len la pilin suwi tawa jan mute,"while in a romantic relationship, to date or have sex with another person without communicating this",mi kama sona e ni: jan mi li **unpa e mi taso ala li toki ala e ni tawa mi**. ni li ike suli tawa mi la mi weka ale e jan ni. | I found out that my partner was **cheating on** me. I was utterly distraught and immediately cut off contact.
-0,ijo vivi,cheek,1,,poka uta,the skin on the sides of the mouth,sitelen pimeja li lon **poka** pi **uta** mi. | I have a **cheek** tattoo.
-0,ijo vivi,cheek,2,,nena monsi,the buttocks,"mi alasa tawa len. taso **monsi** mi li suli mute a! mi tawa la ona li kalama la jan awen li ken kute e mi! | I'm trying to sneak around, but I'm dummy thicc, and the clap of my ass**cheeks** keeps alerting the guards!"
+0,ijo vivi,cheek,,1,poka uta,the skin on the sides of the mouth,sitelen pimeja li lon **poka** pi **uta** mi. | I have a **cheek** tattoo.
+0,ijo vivi,cheek,,2,nena monsi,the buttocks,"mi alasa tawa len. taso **monsi** mi li suli mute a! mi tawa la ona li kalama la jan awen li ken kute e mi! | I'm trying to sneak around, but I'm dummy thicc, and the clap of my ass**cheeks** keeps alerting the guards!"
 0,ijo vivi,cheers,,,"a, wawa, mu, pona ...","joyous expression said when drinking alcohol, a toast",pali mi li pona. o moku pona e telo ni! — **mu**! | Our project is going great. Let's enjoy this drink! — **Cheers**!
 16,"ijo vivi, lipamanka",cheese,,1,ko (soweli); see below,"a dairy product made from mammals' milk, often sold as a block or wheel, or sliced or shredded","mi pali e pan la mi wile pana e **ko pi telo walo soweli** lon ona. | Whenever I make bread, I want to put **cheese** in it. "
 16,lipamanka,cheese,,1a,kiwen,hard cheese,mama mi li tan ma Kanse li pana e **kiwen mute ni tawa mi: ona li kama tan telo soweli.** | My French grandfather gives me a lot of **hard cheeses.**
@@ -488,9 +500,9 @@ kulupu li kama sona e **ike** ni: **len la** jan ni li ante e insa musi li suli 
 16,ijo vivi,cheese,,1d,"lipu, lipu ko",sliced cheese,mi moku e pan e ko e **lipu jelo**. | I'm eating bread with butter and **sliced cheese**.
 16,lipamanka,cheese,,1e,ko walo pimeja; ko soko,blue cheese,"**ko li walo li jo e pimeja lon insa** la mi pilin e ni: mi moku e ona, la mi moli. | **Blue cheese** makes me feel like I'll die if I eat it. "
 6,jan Lakuse,chess,,,musi supa pi jan tu,a board game with two players,"**musi supa pi jan tu** la sona pi jan Alesanta li suli tawa sona mi. | In **chess**, Alexandra's knowledge is greater than mine."
-0,ijo vivi,chest,1,,"(sewi) sijelo, sinpin",upper front part of the [torso],pilin pakala li kama lon **sinpin pi sijelo** ona. | Her **chest** started aching.
-0,ijo vivi,chest,1a,,nena (sinpin),[breasts],jan li awen lukin e **nena** mi la ona li suwi la ni li ike ala tawa mi. | I don't mind someone staring at my **chest** as long as they're cute.
-0,ijo vivi,chest,2,,poki,container,"mi pana e kiwen mani e ko e kiwen ma tawa **poki** suli. | I put diamonds, dirt and cobblestone into a double **chest**."
+0,ijo vivi,chest,,1,"(sewi) sijelo, sinpin",upper front part of the [torso],pilin pakala li kama lon **sinpin pi sijelo** ona. | Her **chest** started aching.
+0,ijo vivi,chest,,1a,nena (sinpin),[breasts],jan li awen lukin e **nena** mi la ona li suwi la ni li ike ala tawa mi. | I don't mind someone staring at my **chest** as long as they're cute.
+0,ijo vivi,chest,,2,poki,container,"mi pana e kiwen mani e ko e kiwen ma tawa **poki** suli. | I put diamonds, dirt and cobblestone into a double **chest**."
 9,mun Nanseki,chicken,n,1a,waso,bird,**waso** li pana e sike; sike ni li ken moku | **Chickens** lay eggs that can be eaten.
 9,pakala Mapuju,chicken,n,1b,"waso, moku waso",meat from a chicken,"suno ni la mi moku e **waso**. | Today we're having **chicken**.
 ijo ale la **moku waso** li pona nanpa wan tawa mi. | **Chicken** is my favorite thing of all."
@@ -740,8 +752,8 @@ ilo waso pi tenpo sin la **ken pakala** li lili. | Modern planes aren't very **d
 0,ilo Tani,darkness,n,,pimeja,the state of having little light,mi ken ala lukin e sina tan **pimeja**. | I can't see you because of the **darkness**.
 0,ijo vivi,data,,,"sona, nanpa",statistical information,"**nanpa** la jan li kama ken moku e kon pi kasi nasa la jan sin mute ala li kama ni. | The **data** shows no significant increase in marijuana consumption after it was legalized.
 lipu li toki e sona pi ma ale la tenpo mute la **sona** li lon ala ma pi kulupu Kalali. | Many world-map infographics have no **data** for Greenland."
-0,ijo vivi,date,1a,,nanpa tenpo,number that identifies a [day] in a calendar system,**nanpa** li lon open lipu li toki e ni: jan li pali e ona lon **tenpo** seme? | The **date** of creation is listed at the top of the page.
-0,ijo vivi,date,1b,,"tenpo, suno",the day itself or its events,"**suno** ni a la mi kama sona e jan mi pi suli mute. | And that was the **date** I met my best friend.
+0,ijo vivi,date,,1a,nanpa tenpo,number that identifies a [day] in a calendar system,**nanpa** li lon open lipu li toki e ni: jan li pali e ona lon **tenpo** seme? | The **date** of creation is listed at the top of the page.
+0,ijo vivi,date,,1b,"tenpo, suno",the day itself or its events,"**suno** ni a la mi kama sona e jan mi pi suli mute. | And that was the **date** I met my best friend.
 mi toki tawa jan pi sona sijelo tan ni: ona o lukin e sijelo mi o alasa e jaki insa. mi toki e **tenpo** tu wan ken tawa ni. | I emailed my doctor for a health checkup and suggested three **dates**."
 0,lipamanka,daughter,,,"meli, jan, kama, lili, meli kama, etc ",a female offspring (usually human) ,"**kama** mi li nanpa wan lon sona nanpa. | My **daughter** is the best at math. 
 mi o pana poka e **meli kama** mi e **meli kama** sina tawa ni: mi ken alasa e pona e ike. | We should put my **daughter** next to your **daughter** and compare their good and bad qualities. "
@@ -754,11 +766,11 @@ mi o pana poka e **meli kama** mi e **meli kama** sina tawa ni: mi ken alasa e p
 2,ijo vivi,dead,,,"lape, pini, pi {wawa, sona, ...} ala",(of a machine) inactive,**sitelen ala** li kama lon linja. ilo li pana ala pana tawa ona? | Looks like the video cable's **dead**. Can you check it's connected properly?
 0,"ijo vivi, jan Saki",deadname,,,"nimi {weka, pini, moli}",former name of someone who changed their name,"ike la lipu mute ni li toki e **nimi pini** mi la mi wile ala lukin e ona. | Unfortunately, many of these documents contain my **deadname**, so I don't really wanna look at them.
 ona ale li awen kepeken **nimi moli** mi la, mi kama toki ala tawa ona. | They kept **deadnaming** me, so I stopped talking to them."
-0,soweli Lapate,deal,1,v,pana,to distribute playing cards in a game,ona li **pana** e lipu musi luka wan tawa jan musi. | She **dealt* seven cards to the players.
-,soweli Lapate,deal,2,v,esun,to trade in something,He **deals** in used cars. | ona li **esun** e ilo tawa pi sin ala.
-,soweli Lapate,deal,3,n,mani,an amount used to purchase something,"You got good **deal** for the house! | sina esun e tomo kepeken **mani** lili!
+0,soweli Lapate,deal,v,1,pana,to distribute playing cards in a game,ona li **pana** e lipu musi luka wan tawa jan musi. | She **dealt* seven cards to the players.
+,soweli Lapate,deal,v,2,esun,to trade in something,He **deals** in used cars. | ona li **esun** e ilo tawa pi sin ala.
+,soweli Lapate,deal,n,3,mani,an amount used to purchase something,"You got good **deal** for the house! | sina esun e tomo kepeken **mani** lili!
 15 dollars?? That's a bad **deal**! | mani luka luka luka a? ni li **mani** pi mute ike!  "
-,soweli Lapate,deal,4,n,mute,a large amount,telo **mute** li lon supa anpa. | There was a good **deal** of water on the floor.
+,soweli Lapate,deal,n,4,mute,a large amount,telo **mute** li lon supa anpa. | There was a good **deal** of water on the floor.
 0,"ijo vivi, soweli Lapate",dear,,,olin; suli; suwi,emotionally important,"mi lape la mi jo e kala suwi ko. mi **olin** a e ona. | I hug a shark plushie to fall asleep. It's very **dear** to me.
 sina **suwi** a tawa mi; sina sona e ni. | You know you are very **dear** to me."
 0,ijo vivi,dear,,,o,(salutation used in letters and emails),jan Moli **o**! sin la mi pana e lipu tawa sina. | **Dear** Molly! I'm writing to you again.
